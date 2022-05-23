@@ -139,15 +139,15 @@ extension CreateProfessionalDevelopmentListViewController {
     //MARK: Done Picker Method
     @objc func doneTimePicker() {
         let formatter = DateFormatter()
-        formatter.dateFormat = "hh:mm a"
-        activeTextField?.resignFirstResponder()
+        formatter.dateFormat = "hh:mm"
+        activeTextField?.resignFirstResponder() 
         timePicker.removeFromSuperview()
     }
     
     //MARK: DatePickerValueChanged Method
     @objc func timePickerValueChanged(_ sender: UIDatePicker) {
         let dateFormatter: DateFormatter = DateFormatter()
-        dateFormatter.dateFormat = "hh:mm a"
+        dateFormatter.dateFormat = "hh:mm"
         let selectedDate = dateFormatter.string(from: sender.date)
         print("Selected value \(selectedDate)")
         activeTextField?.text = selectedDate

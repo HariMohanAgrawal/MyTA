@@ -18,7 +18,7 @@ struct ProfessionEngagementStruct {
     var user_id : String!
     var created_on : String!
 }
-
+ 
 class ProfessionalDevelopmentTableViewCell: UITableViewCell {
     @IBOutlet weak var professionalTitleLbl: UILabel!
     @IBOutlet weak var dateTimeLbl: UILabel!
@@ -32,7 +32,7 @@ class ProfessionalDevelopmentListViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()  
         
-        tblView.tableFooterView = UIView()
+        tblView.tableFooterView = UIView() 
         tblView.reloadData()
     }
     
@@ -90,7 +90,7 @@ extension ProfessionalDevelopmentListViewController : UITableViewDataSource , UI
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let cell = tableView.dequeueReusableCell(withIdentifier: "ProfessionalDevelopmentTableViewCell") as! ProfessionalDevelopmentTableViewCell
         cell.professionalTitleLbl.text = self.listArr[indexPath.row].title
-        cell.dateTimeLbl.text = self.listArr[indexPath.row].date + "  |  " + self.listArr[indexPath.row].start_time
+        cell.dateTimeLbl.text = "\(self.listArr[indexPath.row].date ?? "")        |        \(self.listArr[indexPath.row].start_time ?? "")  -  \(self.listArr[indexPath.row].end_time ?? "")"
         return cell
     }
     
