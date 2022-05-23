@@ -1,0 +1,1289 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D3382E4AEB8C56B815F1E8C /* Pods_MyTA.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 346079DB6291DB8126A7F34D /* Pods_MyTA.framework */; };
+		571098A6279FE879008636A0 /* p1.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 571098A5279FE879008636A0 /* p1.pdf */; };
+		57A6CFCB2721D3AC001E832F /* StatesAndTerritoriesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57A6CFCA2721D3AC001E832F /* StatesAndTerritoriesViewController.swift */; };
+		57A6CFCD2721DE72001E832F /* StatesAndTerritoriesDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57A6CFCC2721DE72001E832F /* StatesAndTerritoriesDetailViewController.swift */; };
+		57B97F5A27005492006F85A5 /* InviteSupervisorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57B97F5927005492006F85A5 /* InviteSupervisorViewController.swift */; };
+		57B97F5C27006539006F85A5 /* PreviewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57B97F5B27006539006F85A5 /* PreviewViewController.swift */; };
+		57DA944A2739254900CF8A27 /* CreateObservationSixViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57DA94492739254800CF8A27 /* CreateObservationSixViewController.swift */; };
+		57DA944C2739559600CF8A27 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 57DA944B2739559500CF8A27 /* GoogleService-Info.plist */; };
+		840936B425DB7DF500FE2B6B /* SuccessfullyCreatedPopUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 840936B325DB7DF500FE2B6B /* SuccessfullyCreatedPopUpViewController.swift */; };
+		840F7D2E2604F8390049068E /* SupervisorSignaturePopUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 840F7D2D2604F8390049068E /* SupervisorSignaturePopUpViewController.swift */; };
+		8414B248259263120088A4E8 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8414B246259263120088A4E8 /* Main.storyboard */; };
+		8414B24A259263170088A4E8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8414B249259263170088A4E8 /* Assets.xcassets */; };
+		8414B24D259263170088A4E8 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8414B24B259263170088A4E8 /* LaunchScreen.storyboard */; };
+		8414B258259263170088A4E8 /* MyTATests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8414B257259263170088A4E8 /* MyTATests.swift */; };
+		8414B263259263170088A4E8 /* MyTAUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8414B262259263170088A4E8 /* MyTAUITests.swift */; };
+		84172ACD2661F7AA00C7FDE2 /* CreateObservationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84172ACC2661F7AA00C7FDE2 /* CreateObservationViewController.swift */; };
+		8422E4BE2684F2A600952C58 /* WelcomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8422E4BD2684F2A600952C58 /* WelcomeViewController.swift */; };
+		8427B29625DC44090006FD8B /* ProfessionalDevelopmentListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8427B29525DC44090006FD8B /* ProfessionalDevelopmentListViewController.swift */; };
+		8427B29B25DC48A50006FD8B /* CreateProfessionalDevelopmentListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8427B29A25DC48A50006FD8B /* CreateProfessionalDevelopmentListViewController.swift */; };
+		8427B2A025DC4C410006FD8B /* ProfessionalDevelopmentDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8427B29F25DC4C410006FD8B /* ProfessionalDevelopmentDetailsViewController.swift */; };
+		8429536A25A381350043CF49 /* CreatePDPPlanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8429536925A381350043CF49 /* CreatePDPPlanViewController.swift */; };
+		842EF62125E3E599003B67AB /* CreateProfessionalMembershipViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842EF62025E3E599003B67AB /* CreateProfessionalMembershipViewController.swift */; };
+		842EF62625E3E7F6003B67AB /* ProfessionalMembershipDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842EF62525E3E7F6003B67AB /* ProfessionalMembershipDetailsViewController.swift */; };
+		844BE9DE25948BA700B80BC9 /* SubscriptionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 844BE9DD25948BA600B80BC9 /* SubscriptionViewController.swift */; };
+		844BE9E925948DBA00B80BC9 /* MyCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 844BE9E425948DBA00B80BC9 /* MyCell.swift */; };
+		844BE9EA25948DBA00B80BC9 /* MyCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 844BE9E525948DBA00B80BC9 /* MyCell.xib */; };
+		845173592594F53300BD7A9E /* AboutUsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845173562594F53300BD7A9E /* AboutUsViewController.swift */; };
+		8451735A2594F53300BD7A9E /* FAQViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845173582594F53300BD7A9E /* FAQViewController.swift */; };
+		8451735F2594FA3900BD7A9E /* TermsAndConditionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8451735C2594FA3800BD7A9E /* TermsAndConditionsViewController.swift */; };
+		845173602594FA3900BD7A9E /* PrivacyPolicyViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8451735E2594FA3800BD7A9E /* PrivacyPolicyViewController.swift */; };
+		845173632595086700BD7A9E /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845173622595086700BD7A9E /* ProfileViewController.swift */; };
+		8451736625950B9300BD7A9E /* FeaturesAndBenefitsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8451736525950B9200BD7A9E /* FeaturesAndBenefitsViewController.swift */; };
+		8451736925950D9200BD7A9E /* ContactUsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8451736825950D9200BD7A9E /* ContactUsViewController.swift */; };
+		84538154266229D300E99FF1 /* ObservationDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84538153266229D300E99FF1 /* ObservationDetailsViewController.swift */; };
+		8453815926623EBB00E99FF1 /* CreateObservationTwoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8453815826623EBB00E99FF1 /* CreateObservationTwoViewController.swift */; };
+		8453815E2662467F00E99FF1 /* CreateObservationThreeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8453815D2662467F00E99FF1 /* CreateObservationThreeViewController.swift */; };
+		8453816326624D7800E99FF1 /* CreateObservationFourViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8453816226624D7800E99FF1 /* CreateObservationFourViewController.swift */; };
+		845B3F9F25DC3F2D0066B7AD /* LessonPlanInfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845B3F9E25DC3F2D0066B7AD /* LessonPlanInfoViewController.swift */; };
+		846D363825948F1D0073FD17 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846D363725948F1D0073FD17 /* HomeViewController.swift */; };
+		8475DD112664AED20010FA30 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8475DD102664AED20010FA30 /* StoreKit.framework */; };
+		847852AB2647A5A800BAE9E6 /* APSTReferenceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 847852AA2647A5A800BAE9E6 /* APSTReferenceViewController.swift */; };
+		8478A2F926178B1E0049EB07 /* PDPPlanYearViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8478A2F826178B1E0049EB07 /* PDPPlanYearViewController.swift */; };
+		847C28AE25D522AB00F162BD /* FeaturesAndBenefitsDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 847C28AD25D522AB00F162BD /* FeaturesAndBenefitsDetailsViewController.swift */; };
+		84947A8C25E624BB00F47B43 /* LessonPlanDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84947A8B25E624BB00F47B43 /* LessonPlanDetailsViewController.swift */; };
+		84947A9125E62D0A00F47B43 /* PDPPlanDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84947A9025E62D0A00F47B43 /* PDPPlanDetailsViewController.swift */; };
+		84B30EFC2609BAD600E09FA1 /* AddSchoolViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B30EFB2609BAD600E09FA1 /* AddSchoolViewController.swift */; };
+		84B344C925FFBE9F008B4F7F /* SignaturePopUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B344C825FFBE9F008B4F7F /* SignaturePopUpViewController.swift */; };
+		84B72129259468C4000F329F /* ChangePasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B72125259468C4000F329F /* ChangePasswordViewController.swift */; };
+		84B7212A259468C4000F329F /* SignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B72126259468C4000F329F /* SignUpViewController.swift */; };
+		84B7212B259468C4000F329F /* ForgotPasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B72127259468C4000F329F /* ForgotPasswordViewController.swift */; };
+		84B7212C259468C4000F329F /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B72128259468C4000F329F /* LoginViewController.swift */; };
+		84C852F6259CE0FA00B80723 /* LessonPlanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84C852F1259CE0FA00B80723 /* LessonPlanViewController.swift */; };
+		84C852F7259CE0FA00B80723 /* MoreViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84C852F3259CE0FA00B80723 /* MoreViewController.swift */; };
+		84C852F8259CE0FA00B80723 /* PDPPlanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84C852F5259CE0FA00B80723 /* PDPPlanViewController.swift */; };
+		84C852FB259CE1B600B80723 /* TabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84C852FA259CE1B500B80723 /* TabBarViewController.swift */; };
+		84CB60EA25DFBCCC006BE011 /* ProfessionalJournalListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CB60E925DFBCCC006BE011 /* ProfessionalJournalListViewController.swift */; };
+		84CB613525DFC742006BE011 /* ProfessionalJournalInfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CB613425DFC742006BE011 /* ProfessionalJournalInfoViewController.swift */; };
+		84CB613A25DFCA99006BE011 /* CreateProfessionaJournalViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CB613925DFCA99006BE011 /* CreateProfessionaJournalViewController.swift */; };
+		84CB613F25DFCD8D006BE011 /* ProfessionalJournalDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CB613E25DFCD8D006BE011 /* ProfessionalJournalDetailsViewController.swift */; };
+		84CB614525DFCF41006BE011 /* CollegialMeetingsListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CB614425DFCF41006BE011 /* CollegialMeetingsListViewController.swift */; };
+		84CB614A25DFD0FD006BE011 /* CreateCollegialMeetingsListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CB614925DFD0FD006BE011 /* CreateCollegialMeetingsListViewController.swift */; };
+		84CB614F25DFD2D6006BE011 /* CollegialMeetingsDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CB614E25DFD2D6006BE011 /* CollegialMeetingsDetailsViewController.swift */; };
+		84CB615525DFD5CF006BE011 /* ProfessionalMembershipListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CB615425DFD5CF006BE011 /* ProfessionalMembershipListViewController.swift */; };
+		84DA1F9325D54A4700D5BB82 /* EditProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84DA1F9225D54A4700D5BB82 /* EditProfileViewController.swift */; };
+		84DF67D725AEB18700BC1C88 /* CreateLessonPlanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84DF67D625AEB18700BC1C88 /* CreateLessonPlanViewController.swift */; };
+		84F13EAF266155C6005A0D92 /* ObservationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F13EAE266155C6005A0D92 /* ObservationViewController.swift */; };
+		84FE04822593C7260019E383 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84FE04702593C7260019E383 /* AppDelegate.swift */; };
+		84FE04832593C7260019E383 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84FE04722593C7260019E383 /* Constants.swift */; };
+		84FE04842593C7260019E383 /* Internet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84FE04742593C7260019E383 /* Internet.swift */; };
+		84FE04852593C7260019E383 /* ServerClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84FE04752593C7260019E383 /* ServerClass.swift */; };
+		84FE04882593C7260019E383 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84FE047A2593C7260019E383 /* Extensions.swift */; };
+		84FE04892593C7260019E383 /* RobotoCondensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84FE047C2593C7260019E383 /* RobotoCondensed-Bold.ttf */; };
+		84FE048A2593C7260019E383 /* RobotoCondensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84FE047D2593C7260019E383 /* RobotoCondensed-Regular.ttf */; };
+		84FE048B2593C7260019E383 /* iToast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84FE047F2593C7260019E383 /* iToast.swift */; };
+		84FE048C2593C7260019E383 /* ValidationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84FE04812593C7260019E383 /* ValidationManager.swift */; };
+		8D7D7C753ACA3F59574F8AE1 /* Pods_MyTA_MyTAUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B32B9791C5070693D8F62349 /* Pods_MyTA_MyTAUITests.framework */; };
+		E60A0CC71339AD5F306F7201 /* Pods_MyTATests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6059D542342F2315E4FC3B3A /* Pods_MyTATests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8414B254259263170088A4E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8414B235259263120088A4E8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8414B23C259263120088A4E8;
+			remoteInfo = MyTA;
+		};
+		8414B25F259263170088A4E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8414B235259263120088A4E8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8414B23C259263120088A4E8;
+			remoteInfo = MyTA;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1E0493D068805336A3771565 /* Pods-MyTA-MyTAUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyTA-MyTAUITests.release.xcconfig"; path = "Target Support Files/Pods-MyTA-MyTAUITests/Pods-MyTA-MyTAUITests.release.xcconfig"; sourceTree = "<group>"; };
+		21D4C1738C1069ED1E191A95 /* Pods-MyTA-MyTAUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyTA-MyTAUITests.debug.xcconfig"; path = "Target Support Files/Pods-MyTA-MyTAUITests/Pods-MyTA-MyTAUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		346079DB6291DB8126A7F34D /* Pods_MyTA.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MyTA.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B1BF707113D07974293F13D /* Pods-MyTATests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyTATests.debug.xcconfig"; path = "Target Support Files/Pods-MyTATests/Pods-MyTATests.debug.xcconfig"; sourceTree = "<group>"; };
+		44A057D4A45C18B2AAC40C0C /* Pods-MyTA.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyTA.debug.xcconfig"; path = "Target Support Files/Pods-MyTA/Pods-MyTA.debug.xcconfig"; sourceTree = "<group>"; };
+		571098A5279FE879008636A0 /* p1.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = p1.pdf; sourceTree = "<group>"; };
+		57A6CFCA2721D3AC001E832F /* StatesAndTerritoriesViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StatesAndTerritoriesViewController.swift; sourceTree = "<group>"; };
+		57A6CFCC2721DE72001E832F /* StatesAndTerritoriesDetailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StatesAndTerritoriesDetailViewController.swift; sourceTree = "<group>"; };
+		57B97F5927005492006F85A5 /* InviteSupervisorViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = InviteSupervisorViewController.swift; sourceTree = "<group>"; };
+		57B97F5B27006539006F85A5 /* PreviewViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PreviewViewController.swift; sourceTree = "<group>"; };
+		57DA94492739254800CF8A27 /* CreateObservationSixViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateObservationSixViewController.swift; sourceTree = "<group>"; };
+		57DA944B2739559500CF8A27 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		6059D542342F2315E4FC3B3A /* Pods_MyTATests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MyTATests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		840936B325DB7DF500FE2B6B /* SuccessfullyCreatedPopUpViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SuccessfullyCreatedPopUpViewController.swift; sourceTree = "<group>"; };
+		840F7D2D2604F8390049068E /* SupervisorSignaturePopUpViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SupervisorSignaturePopUpViewController.swift; sourceTree = "<group>"; };
+		8414B23D259263120088A4E8 /* MyTA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyTA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8414B247259263120088A4E8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		8414B249259263170088A4E8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8414B24C259263170088A4E8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		8414B24E259263170088A4E8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8414B253259263170088A4E8 /* MyTATests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyTATests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8414B257259263170088A4E8 /* MyTATests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTATests.swift; sourceTree = "<group>"; };
+		8414B259259263170088A4E8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8414B25E259263170088A4E8 /* MyTAUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyTAUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8414B262259263170088A4E8 /* MyTAUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTAUITests.swift; sourceTree = "<group>"; };
+		8414B264259263170088A4E8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		84172ACC2661F7AA00C7FDE2 /* CreateObservationViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateObservationViewController.swift; sourceTree = "<group>"; };
+		8422E4BD2684F2A600952C58 /* WelcomeViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WelcomeViewController.swift; sourceTree = "<group>"; };
+		8427B29525DC44090006FD8B /* ProfessionalDevelopmentListViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfessionalDevelopmentListViewController.swift; sourceTree = "<group>"; };
+		8427B29A25DC48A50006FD8B /* CreateProfessionalDevelopmentListViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateProfessionalDevelopmentListViewController.swift; sourceTree = "<group>"; };
+		8427B29F25DC4C410006FD8B /* ProfessionalDevelopmentDetailsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfessionalDevelopmentDetailsViewController.swift; sourceTree = "<group>"; };
+		8429536925A381350043CF49 /* CreatePDPPlanViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreatePDPPlanViewController.swift; sourceTree = "<group>"; };
+		842EF62025E3E599003B67AB /* CreateProfessionalMembershipViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateProfessionalMembershipViewController.swift; sourceTree = "<group>"; };
+		842EF62525E3E7F6003B67AB /* ProfessionalMembershipDetailsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfessionalMembershipDetailsViewController.swift; sourceTree = "<group>"; };
+		844BE9DD25948BA600B80BC9 /* SubscriptionViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SubscriptionViewController.swift; sourceTree = "<group>"; };
+		844BE9E425948DBA00B80BC9 /* MyCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MyCell.swift; sourceTree = "<group>"; };
+		844BE9E525948DBA00B80BC9 /* MyCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = MyCell.xib; sourceTree = "<group>"; };
+		845173562594F53300BD7A9E /* AboutUsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AboutUsViewController.swift; sourceTree = "<group>"; };
+		845173582594F53300BD7A9E /* FAQViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FAQViewController.swift; sourceTree = "<group>"; };
+		8451735C2594FA3800BD7A9E /* TermsAndConditionsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TermsAndConditionsViewController.swift; sourceTree = "<group>"; };
+		8451735E2594FA3800BD7A9E /* PrivacyPolicyViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PrivacyPolicyViewController.swift; sourceTree = "<group>"; };
+		845173622595086700BD7A9E /* ProfileViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		8451736525950B9200BD7A9E /* FeaturesAndBenefitsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FeaturesAndBenefitsViewController.swift; sourceTree = "<group>"; };
+		8451736825950D9200BD7A9E /* ContactUsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ContactUsViewController.swift; sourceTree = "<group>"; };
+		84538153266229D300E99FF1 /* ObservationDetailsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ObservationDetailsViewController.swift; sourceTree = "<group>"; };
+		8453815826623EBB00E99FF1 /* CreateObservationTwoViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateObservationTwoViewController.swift; sourceTree = "<group>"; };
+		8453815D2662467F00E99FF1 /* CreateObservationThreeViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateObservationThreeViewController.swift; sourceTree = "<group>"; };
+		8453816226624D7800E99FF1 /* CreateObservationFourViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateObservationFourViewController.swift; sourceTree = "<group>"; };
+		845B3F9E25DC3F2D0066B7AD /* LessonPlanInfoViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LessonPlanInfoViewController.swift; sourceTree = "<group>"; };
+		846D363725948F1D0073FD17 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		8474331725ADA162000BBDD2 /* MyTA.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MyTA.entitlements; sourceTree = "<group>"; };
+		8475DD102664AED20010FA30 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		847852AA2647A5A800BAE9E6 /* APSTReferenceViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = APSTReferenceViewController.swift; sourceTree = "<group>"; };
+		8478A2F826178B1E0049EB07 /* PDPPlanYearViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PDPPlanYearViewController.swift; sourceTree = "<group>"; };
+		847C28AD25D522AB00F162BD /* FeaturesAndBenefitsDetailsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FeaturesAndBenefitsDetailsViewController.swift; sourceTree = "<group>"; };
+		84947A8B25E624BB00F47B43 /* LessonPlanDetailsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LessonPlanDetailsViewController.swift; sourceTree = "<group>"; };
+		84947A9025E62D0A00F47B43 /* PDPPlanDetailsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PDPPlanDetailsViewController.swift; sourceTree = "<group>"; };
+		84B30EFB2609BAD600E09FA1 /* AddSchoolViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddSchoolViewController.swift; sourceTree = "<group>"; };
+		84B344C825FFBE9F008B4F7F /* SignaturePopUpViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SignaturePopUpViewController.swift; sourceTree = "<group>"; };
+		84B72125259468C4000F329F /* ChangePasswordViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChangePasswordViewController.swift; sourceTree = "<group>"; };
+		84B72126259468C4000F329F /* SignUpViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SignUpViewController.swift; sourceTree = "<group>"; };
+		84B72127259468C4000F329F /* ForgotPasswordViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ForgotPasswordViewController.swift; sourceTree = "<group>"; };
+		84B72128259468C4000F329F /* LoginViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		84C852F1259CE0FA00B80723 /* LessonPlanViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LessonPlanViewController.swift; sourceTree = "<group>"; };
+		84C852F3259CE0FA00B80723 /* MoreViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MoreViewController.swift; sourceTree = "<group>"; };
+		84C852F5259CE0FA00B80723 /* PDPPlanViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PDPPlanViewController.swift; sourceTree = "<group>"; };
+		84C852FA259CE1B500B80723 /* TabBarViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TabBarViewController.swift; sourceTree = "<group>"; };
+		84CB60E925DFBCCC006BE011 /* ProfessionalJournalListViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfessionalJournalListViewController.swift; sourceTree = "<group>"; };
+		84CB613425DFC742006BE011 /* ProfessionalJournalInfoViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfessionalJournalInfoViewController.swift; sourceTree = "<group>"; };
+		84CB613925DFCA99006BE011 /* CreateProfessionaJournalViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateProfessionaJournalViewController.swift; sourceTree = "<group>"; };
+		84CB613E25DFCD8D006BE011 /* ProfessionalJournalDetailsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfessionalJournalDetailsViewController.swift; sourceTree = "<group>"; };
+		84CB614425DFCF41006BE011 /* CollegialMeetingsListViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CollegialMeetingsListViewController.swift; sourceTree = "<group>"; };
+		84CB614925DFD0FD006BE011 /* CreateCollegialMeetingsListViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateCollegialMeetingsListViewController.swift; sourceTree = "<group>"; };
+		84CB614E25DFD2D6006BE011 /* CollegialMeetingsDetailsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CollegialMeetingsDetailsViewController.swift; sourceTree = "<group>"; };
+		84CB615425DFD5CF006BE011 /* ProfessionalMembershipListViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfessionalMembershipListViewController.swift; sourceTree = "<group>"; };
+		84DA1F9225D54A4700D5BB82 /* EditProfileViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EditProfileViewController.swift; sourceTree = "<group>"; };
+		84DF67D625AEB18700BC1C88 /* CreateLessonPlanViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateLessonPlanViewController.swift; sourceTree = "<group>"; };
+		84F13EAE266155C6005A0D92 /* ObservationViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ObservationViewController.swift; sourceTree = "<group>"; };
+		84FE04702593C7260019E383 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		84FE04722593C7260019E383 /* Constants.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		84FE04742593C7260019E383 /* Internet.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Internet.swift; sourceTree = "<group>"; };
+		84FE04752593C7260019E383 /* ServerClass.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ServerClass.swift; sourceTree = "<group>"; };
+		84FE047A2593C7260019E383 /* Extensions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		84FE047C2593C7260019E383 /* RobotoCondensed-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "RobotoCondensed-Bold.ttf"; sourceTree = "<group>"; };
+		84FE047D2593C7260019E383 /* RobotoCondensed-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "RobotoCondensed-Regular.ttf"; sourceTree = "<group>"; };
+		84FE047F2593C7260019E383 /* iToast.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = iToast.swift; sourceTree = "<group>"; };
+		84FE04812593C7260019E383 /* ValidationManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ValidationManager.swift; sourceTree = "<group>"; };
+		A24B3C7E09CD9B2FDAECE74C /* Pods-MyTA.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyTA.release.xcconfig"; path = "Target Support Files/Pods-MyTA/Pods-MyTA.release.xcconfig"; sourceTree = "<group>"; };
+		A4C5290FE44CBE7D4A58DF76 /* Pods-MyTATests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyTATests.release.xcconfig"; path = "Target Support Files/Pods-MyTATests/Pods-MyTATests.release.xcconfig"; sourceTree = "<group>"; };
+		B32B9791C5070693D8F62349 /* Pods_MyTA_MyTAUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MyTA_MyTAUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8414B23A259263120088A4E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0D3382E4AEB8C56B815F1E8C /* Pods_MyTA.framework in Frameworks */,
+				8475DD112664AED20010FA30 /* StoreKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8414B250259263170088A4E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E60A0CC71339AD5F306F7201 /* Pods_MyTATests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8414B25B259263170088A4E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D7D7C753ACA3F59574F8AE1 /* Pods_MyTA_MyTAUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		67D21F27DCF6722EB1BBF114 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				44A057D4A45C18B2AAC40C0C /* Pods-MyTA.debug.xcconfig */,
+				A24B3C7E09CD9B2FDAECE74C /* Pods-MyTA.release.xcconfig */,
+				21D4C1738C1069ED1E191A95 /* Pods-MyTA-MyTAUITests.debug.xcconfig */,
+				1E0493D068805336A3771565 /* Pods-MyTA-MyTAUITests.release.xcconfig */,
+				3B1BF707113D07974293F13D /* Pods-MyTATests.debug.xcconfig */,
+				A4C5290FE44CBE7D4A58DF76 /* Pods-MyTATests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		8414B234259263120088A4E8 = {
+			isa = PBXGroup;
+			children = (
+				8414B23F259263120088A4E8 /* MyTA */,
+				8414B256259263170088A4E8 /* MyTATests */,
+				8414B261259263170088A4E8 /* MyTAUITests */,
+				8414B23E259263120088A4E8 /* Products */,
+				67D21F27DCF6722EB1BBF114 /* Pods */,
+				ED2D20E2D0A3384010D0AE40 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		8414B23E259263120088A4E8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8414B23D259263120088A4E8 /* MyTA.app */,
+				8414B253259263170088A4E8 /* MyTATests.xctest */,
+				8414B25E259263170088A4E8 /* MyTAUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8414B23F259263120088A4E8 /* MyTA */ = {
+			isa = PBXGroup;
+			children = (
+				571098A5279FE879008636A0 /* p1.pdf */,
+				57DA944B2739559500CF8A27 /* GoogleService-Info.plist */,
+				8474331725ADA162000BBDD2 /* MyTA.entitlements */,
+				84FE04732593C7260019E383 /* API_Class */,
+				84FE046F2593C7260019E383 /* AppDelegate */,
+				84FE04712593C7260019E383 /* Constants */,
+				844BE9E225948DBA00B80BC9 /* TableViewCells */,
+				84FE04792593C7260019E383 /* Extensions */,
+				84FE047B2593C7260019E383 /* Fonts */,
+				84FE047E2593C7260019E383 /* iToast */,
+				84FE04802593C7260019E383 /* Utility */,
+				84B72123259468C4000F329F /* ViewControllers */,
+				8414B246259263120088A4E8 /* Main.storyboard */,
+				8414B249259263170088A4E8 /* Assets.xcassets */,
+				8414B24B259263170088A4E8 /* LaunchScreen.storyboard */,
+				8414B24E259263170088A4E8 /* Info.plist */,
+			);
+			path = MyTA;
+			sourceTree = "<group>";
+		};
+		8414B256259263170088A4E8 /* MyTATests */ = {
+			isa = PBXGroup;
+			children = (
+				8414B257259263170088A4E8 /* MyTATests.swift */,
+				8414B259259263170088A4E8 /* Info.plist */,
+			);
+			path = MyTATests;
+			sourceTree = "<group>";
+		};
+		8414B261259263170088A4E8 /* MyTAUITests */ = {
+			isa = PBXGroup;
+			children = (
+				8414B262259263170088A4E8 /* MyTAUITests.swift */,
+				8414B264259263170088A4E8 /* Info.plist */,
+			);
+			path = MyTAUITests;
+			sourceTree = "<group>";
+		};
+		8427B29425DC43C50006FD8B /* ProfessionalDevelopmentViewController */ = {
+			isa = PBXGroup;
+			children = (
+				8427B29525DC44090006FD8B /* ProfessionalDevelopmentListViewController.swift */,
+				8427B29A25DC48A50006FD8B /* CreateProfessionalDevelopmentListViewController.swift */,
+				8427B29F25DC4C410006FD8B /* ProfessionalDevelopmentDetailsViewController.swift */,
+			);
+			path = ProfessionalDevelopmentViewController;
+			sourceTree = "<group>";
+		};
+		844BE9E225948DBA00B80BC9 /* TableViewCells */ = {
+			isa = PBXGroup;
+			children = (
+				844BE9E325948DBA00B80BC9 /* DropDownCells */,
+			);
+			path = TableViewCells;
+			sourceTree = "<group>";
+		};
+		844BE9E325948DBA00B80BC9 /* DropDownCells */ = {
+			isa = PBXGroup;
+			children = (
+				844BE9E425948DBA00B80BC9 /* MyCell.swift */,
+				844BE9E525948DBA00B80BC9 /* MyCell.xib */,
+			);
+			path = DropDownCells;
+			sourceTree = "<group>";
+		};
+		845173552594F53300BD7A9E /* AboutUsViewController */ = {
+			isa = PBXGroup;
+			children = (
+				845173562594F53300BD7A9E /* AboutUsViewController.swift */,
+			);
+			path = AboutUsViewController;
+			sourceTree = "<group>";
+		};
+		845173572594F53300BD7A9E /* FAQViewController */ = {
+			isa = PBXGroup;
+			children = (
+				845173582594F53300BD7A9E /* FAQViewController.swift */,
+			);
+			path = FAQViewController;
+			sourceTree = "<group>";
+		};
+		8451735B2594FA3800BD7A9E /* TermsAndConditionsViewController */ = {
+			isa = PBXGroup;
+			children = (
+				8451735C2594FA3800BD7A9E /* TermsAndConditionsViewController.swift */,
+			);
+			path = TermsAndConditionsViewController;
+			sourceTree = "<group>";
+		};
+		8451735D2594FA3800BD7A9E /* PrivacyPolicyViewController */ = {
+			isa = PBXGroup;
+			children = (
+				8451735E2594FA3800BD7A9E /* PrivacyPolicyViewController.swift */,
+			);
+			path = PrivacyPolicyViewController;
+			sourceTree = "<group>";
+		};
+		845173612595086700BD7A9E /* ProfileViewController */ = {
+			isa = PBXGroup;
+			children = (
+				845173622595086700BD7A9E /* ProfileViewController.swift */,
+				84DA1F9225D54A4700D5BB82 /* EditProfileViewController.swift */,
+			);
+			path = ProfileViewController;
+			sourceTree = "<group>";
+		};
+		8451736425950B9200BD7A9E /* FeaturesAndBenefitsViewController */ = {
+			isa = PBXGroup;
+			children = (
+				8451736525950B9200BD7A9E /* FeaturesAndBenefitsViewController.swift */,
+				847C28AD25D522AB00F162BD /* FeaturesAndBenefitsDetailsViewController.swift */,
+			);
+			path = FeaturesAndBenefitsViewController;
+			sourceTree = "<group>";
+		};
+		8451736725950D9200BD7A9E /* ContactUsViewController */ = {
+			isa = PBXGroup;
+			children = (
+				8451736825950D9200BD7A9E /* ContactUsViewController.swift */,
+			);
+			path = ContactUsViewController;
+			sourceTree = "<group>";
+		};
+		846D363625948F040073FD17 /* HomeViewController */ = {
+			isa = PBXGroup;
+			children = (
+				846D363725948F1D0073FD17 /* HomeViewController.swift */,
+			);
+			path = HomeViewController;
+			sourceTree = "<group>";
+		};
+		847852A92647A5A800BAE9E6 /* APSTReferenceViewController */ = {
+			isa = PBXGroup;
+			children = (
+				847852AA2647A5A800BAE9E6 /* APSTReferenceViewController.swift */,
+				57B97F5B27006539006F85A5 /* PreviewViewController.swift */,
+			);
+			path = APSTReferenceViewController;
+			sourceTree = "<group>";
+		};
+		84B30EFA2609BAD600E09FA1 /* AddSchoolViewController */ = {
+			isa = PBXGroup;
+			children = (
+				84B30EFB2609BAD600E09FA1 /* AddSchoolViewController.swift */,
+			);
+			path = AddSchoolViewController;
+			sourceTree = "<group>";
+		};
+		84B344C725FFBE9F008B4F7F /* SignaturePopUpViewController */ = {
+			isa = PBXGroup;
+			children = (
+				84B344C825FFBE9F008B4F7F /* SignaturePopUpViewController.swift */,
+				840F7D2D2604F8390049068E /* SupervisorSignaturePopUpViewController.swift */,
+			);
+			path = SignaturePopUpViewController;
+			sourceTree = "<group>";
+		};
+		84B72123259468C4000F329F /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				84C3AEFD25AF6BD00049D3C1 /* InitialViewController */,
+				84B72124259468C4000F329F /* Login & SignUp */,
+				8451736425950B9200BD7A9E /* FeaturesAndBenefitsViewController */,
+				845173552594F53300BD7A9E /* AboutUsViewController */,
+				8451735D2594FA3800BD7A9E /* PrivacyPolicyViewController */,
+				8451735B2594FA3800BD7A9E /* TermsAndConditionsViewController */,
+				845173572594F53300BD7A9E /* FAQViewController */,
+				845173612595086700BD7A9E /* ProfileViewController */,
+				84B30EFA2609BAD600E09FA1 /* AddSchoolViewController */,
+				8451736725950D9200BD7A9E /* ContactUsViewController */,
+				84C852F9259CE1B500B80723 /* TabBarViewController */,
+				846D363625948F040073FD17 /* HomeViewController */,
+				84C852F4259CE0FA00B80723 /* PDPPlanViewController */,
+				847852A92647A5A800BAE9E6 /* APSTReferenceViewController */,
+				84B344C725FFBE9F008B4F7F /* SignaturePopUpViewController */,
+				84C852F0259CE0FA00B80723 /* LessonPlanViewController */,
+				84F13EAD266155C6005A0D92 /* ObservationViewController */,
+				84C852F2259CE0FA00B80723 /* MoreViewController */,
+				84CB60E825DFBBE0006BE011 /* ProfessionalJournalViewController */,
+				8427B29425DC43C50006FD8B /* ProfessionalDevelopmentViewController */,
+				84CB614325DFCF10006BE011 /* CollegialMeetingsViewController */,
+				84CB615325DFD5CF006BE011 /* ProfessionalMembershipViewController */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		84B72124259468C4000F329F /* Login & SignUp */ = {
+			isa = PBXGroup;
+			children = (
+				84B72128259468C4000F329F /* LoginViewController.swift */,
+				84B72126259468C4000F329F /* SignUpViewController.swift */,
+				844BE9DD25948BA600B80BC9 /* SubscriptionViewController.swift */,
+				84B72127259468C4000F329F /* ForgotPasswordViewController.swift */,
+				84B72125259468C4000F329F /* ChangePasswordViewController.swift */,
+			);
+			path = "Login & SignUp";
+			sourceTree = "<group>";
+		};
+		84C3AEFD25AF6BD00049D3C1 /* InitialViewController */ = {
+			isa = PBXGroup;
+			children = (
+				8422E4BD2684F2A600952C58 /* WelcomeViewController.swift */,
+			);
+			path = InitialViewController;
+			sourceTree = "<group>";
+		};
+		84C852F0259CE0FA00B80723 /* LessonPlanViewController */ = {
+			isa = PBXGroup;
+			children = (
+				84C852F1259CE0FA00B80723 /* LessonPlanViewController.swift */,
+				84DF67D625AEB18700BC1C88 /* CreateLessonPlanViewController.swift */,
+				845B3F9E25DC3F2D0066B7AD /* LessonPlanInfoViewController.swift */,
+				84947A8B25E624BB00F47B43 /* LessonPlanDetailsViewController.swift */,
+			);
+			path = LessonPlanViewController;
+			sourceTree = "<group>";
+		};
+		84C852F2259CE0FA00B80723 /* MoreViewController */ = {
+			isa = PBXGroup;
+			children = (
+				84C852F3259CE0FA00B80723 /* MoreViewController.swift */,
+				57A6CFCA2721D3AC001E832F /* StatesAndTerritoriesViewController.swift */,
+				57A6CFCC2721DE72001E832F /* StatesAndTerritoriesDetailViewController.swift */,
+			);
+			path = MoreViewController;
+			sourceTree = "<group>";
+		};
+		84C852F4259CE0FA00B80723 /* PDPPlanViewController */ = {
+			isa = PBXGroup;
+			children = (
+				8478A2F826178B1E0049EB07 /* PDPPlanYearViewController.swift */,
+				84C852F5259CE0FA00B80723 /* PDPPlanViewController.swift */,
+				8429536925A381350043CF49 /* CreatePDPPlanViewController.swift */,
+				57B97F5927005492006F85A5 /* InviteSupervisorViewController.swift */,
+				840936B325DB7DF500FE2B6B /* SuccessfullyCreatedPopUpViewController.swift */,
+				84947A9025E62D0A00F47B43 /* PDPPlanDetailsViewController.swift */,
+			);
+			path = PDPPlanViewController;
+			sourceTree = "<group>";
+		};
+		84C852F9259CE1B500B80723 /* TabBarViewController */ = {
+			isa = PBXGroup;
+			children = (
+				84C852FA259CE1B500B80723 /* TabBarViewController.swift */,
+			);
+			path = TabBarViewController;
+			sourceTree = "<group>";
+		};
+		84CB60E825DFBBE0006BE011 /* ProfessionalJournalViewController */ = {
+			isa = PBXGroup;
+			children = (
+				84CB60E925DFBCCC006BE011 /* ProfessionalJournalListViewController.swift */,
+				84CB613425DFC742006BE011 /* ProfessionalJournalInfoViewController.swift */,
+				84CB613925DFCA99006BE011 /* CreateProfessionaJournalViewController.swift */,
+				84CB613E25DFCD8D006BE011 /* ProfessionalJournalDetailsViewController.swift */,
+			);
+			path = ProfessionalJournalViewController;
+			sourceTree = "<group>";
+		};
+		84CB614325DFCF10006BE011 /* CollegialMeetingsViewController */ = {
+			isa = PBXGroup;
+			children = (
+				84CB614425DFCF41006BE011 /* CollegialMeetingsListViewController.swift */,
+				84CB614925DFD0FD006BE011 /* CreateCollegialMeetingsListViewController.swift */,
+				84CB614E25DFD2D6006BE011 /* CollegialMeetingsDetailsViewController.swift */,
+			);
+			path = CollegialMeetingsViewController;
+			sourceTree = "<group>";
+		};
+		84CB615325DFD5CF006BE011 /* ProfessionalMembershipViewController */ = {
+			isa = PBXGroup;
+			children = (
+				84CB615425DFD5CF006BE011 /* ProfessionalMembershipListViewController.swift */,
+				842EF62025E3E599003B67AB /* CreateProfessionalMembershipViewController.swift */,
+				842EF62525E3E7F6003B67AB /* ProfessionalMembershipDetailsViewController.swift */,
+			);
+			path = ProfessionalMembershipViewController;
+			sourceTree = "<group>";
+		};
+		84F13EAD266155C6005A0D92 /* ObservationViewController */ = {
+			isa = PBXGroup;
+			children = (
+				84F13EAE266155C6005A0D92 /* ObservationViewController.swift */,
+				84538153266229D300E99FF1 /* ObservationDetailsViewController.swift */,
+				84172ACC2661F7AA00C7FDE2 /* CreateObservationViewController.swift */,
+				57DA94492739254800CF8A27 /* CreateObservationSixViewController.swift */,
+				8453815826623EBB00E99FF1 /* CreateObservationTwoViewController.swift */,
+				8453815D2662467F00E99FF1 /* CreateObservationThreeViewController.swift */,
+				8453816226624D7800E99FF1 /* CreateObservationFourViewController.swift */,
+			);
+			path = ObservationViewController;
+			sourceTree = "<group>";
+		};
+		84FE046F2593C7260019E383 /* AppDelegate */ = {
+			isa = PBXGroup;
+			children = (
+				84FE04702593C7260019E383 /* AppDelegate.swift */,
+			);
+			path = AppDelegate;
+			sourceTree = "<group>";
+		};
+		84FE04712593C7260019E383 /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				84FE04722593C7260019E383 /* Constants.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		84FE04732593C7260019E383 /* API_Class */ = {
+			isa = PBXGroup;
+			children = (
+				84FE04742593C7260019E383 /* Internet.swift */,
+				84FE04752593C7260019E383 /* ServerClass.swift */,
+			);
+			path = API_Class;
+			sourceTree = "<group>";
+		};
+		84FE04792593C7260019E383 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				84FE047A2593C7260019E383 /* Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		84FE047B2593C7260019E383 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				84FE047C2593C7260019E383 /* RobotoCondensed-Bold.ttf */,
+				84FE047D2593C7260019E383 /* RobotoCondensed-Regular.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		84FE047E2593C7260019E383 /* iToast */ = {
+			isa = PBXGroup;
+			children = (
+				84FE047F2593C7260019E383 /* iToast.swift */,
+			);
+			path = iToast;
+			sourceTree = "<group>";
+		};
+		84FE04802593C7260019E383 /* Utility */ = {
+			isa = PBXGroup;
+			children = (
+				84FE04812593C7260019E383 /* ValidationManager.swift */,
+			);
+			path = Utility;
+			sourceTree = "<group>";
+		};
+		ED2D20E2D0A3384010D0AE40 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8475DD102664AED20010FA30 /* StoreKit.framework */,
+				346079DB6291DB8126A7F34D /* Pods_MyTA.framework */,
+				B32B9791C5070693D8F62349 /* Pods_MyTA_MyTAUITests.framework */,
+				6059D542342F2315E4FC3B3A /* Pods_MyTATests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8414B23C259263120088A4E8 /* MyTA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8414B267259263170088A4E8 /* Build configuration list for PBXNativeTarget "MyTA" */;
+			buildPhases = (
+				5E5C3F17E71DB18904C8A981 /* [CP] Check Pods Manifest.lock */,
+				8414B239259263120088A4E8 /* Sources */,
+				8414B23A259263120088A4E8 /* Frameworks */,
+				8414B23B259263120088A4E8 /* Resources */,
+				ED2CF731661FC7406720D90C /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MyTA;
+			productName = MyTA;
+			productReference = 8414B23D259263120088A4E8 /* MyTA.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8414B252259263170088A4E8 /* MyTATests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8414B26A259263170088A4E8 /* Build configuration list for PBXNativeTarget "MyTATests" */;
+			buildPhases = (
+				2E724D4AF1557502E39248E5 /* [CP] Check Pods Manifest.lock */,
+				8414B24F259263170088A4E8 /* Sources */,
+				8414B250259263170088A4E8 /* Frameworks */,
+				8414B251259263170088A4E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8414B255259263170088A4E8 /* PBXTargetDependency */,
+			);
+			name = MyTATests;
+			productName = MyTATests;
+			productReference = 8414B253259263170088A4E8 /* MyTATests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8414B25D259263170088A4E8 /* MyTAUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8414B26D259263170088A4E8 /* Build configuration list for PBXNativeTarget "MyTAUITests" */;
+			buildPhases = (
+				D4D8F0F7EDF7827C5715B2CA /* [CP] Check Pods Manifest.lock */,
+				8414B25A259263170088A4E8 /* Sources */,
+				8414B25B259263170088A4E8 /* Frameworks */,
+				8414B25C259263170088A4E8 /* Resources */,
+				FF5BEF77B94C2D3E5F8B479B /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8414B260259263170088A4E8 /* PBXTargetDependency */,
+			);
+			name = MyTAUITests;
+			productName = MyTAUITests;
+			productReference = 8414B25E259263170088A4E8 /* MyTAUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8414B235259263120088A4E8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1130;
+				LastUpgradeCheck = 1130;
+				ORGANIZATIONNAME = admin;
+				TargetAttributes = {
+					8414B23C259263120088A4E8 = {
+						CreatedOnToolsVersion = 11.3.1;
+					};
+					8414B252259263170088A4E8 = {
+						CreatedOnToolsVersion = 11.3.1;
+						TestTargetID = 8414B23C259263120088A4E8;
+					};
+					8414B25D259263170088A4E8 = {
+						CreatedOnToolsVersion = 11.3.1;
+						TestTargetID = 8414B23C259263120088A4E8;
+					};
+				};
+			};
+			buildConfigurationList = 8414B238259263120088A4E8 /* Build configuration list for PBXProject "MyTA" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8414B234259263120088A4E8;
+			productRefGroup = 8414B23E259263120088A4E8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8414B23C259263120088A4E8 /* MyTA */,
+				8414B252259263170088A4E8 /* MyTATests */,
+				8414B25D259263170088A4E8 /* MyTAUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8414B23B259263120088A4E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84FE048A2593C7260019E383 /* RobotoCondensed-Regular.ttf in Resources */,
+				844BE9EA25948DBA00B80BC9 /* MyCell.xib in Resources */,
+				8414B24D259263170088A4E8 /* LaunchScreen.storyboard in Resources */,
+				84FE04892593C7260019E383 /* RobotoCondensed-Bold.ttf in Resources */,
+				8414B24A259263170088A4E8 /* Assets.xcassets in Resources */,
+				8414B248259263120088A4E8 /* Main.storyboard in Resources */,
+				57DA944C2739559600CF8A27 /* GoogleService-Info.plist in Resources */,
+				571098A6279FE879008636A0 /* p1.pdf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8414B251259263170088A4E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8414B25C259263170088A4E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2E724D4AF1557502E39248E5 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MyTATests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		5E5C3F17E71DB18904C8A981 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MyTA-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D4D8F0F7EDF7827C5715B2CA /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MyTA-MyTAUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		ED2CF731661FC7406720D90C /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MyTA/Pods-MyTA-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MyTA/Pods-MyTA-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MyTA/Pods-MyTA-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FF5BEF77B94C2D3E5F8B479B /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MyTA-MyTAUITests/Pods-MyTA-MyTAUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MyTA-MyTAUITests/Pods-MyTA-MyTAUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MyTA-MyTAUITests/Pods-MyTA-MyTAUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8414B239259263120088A4E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8427B29B25DC48A50006FD8B /* CreateProfessionalDevelopmentListViewController.swift in Sources */,
+				84CB614F25DFD2D6006BE011 /* CollegialMeetingsDetailsViewController.swift in Sources */,
+				84B7212C259468C4000F329F /* LoginViewController.swift in Sources */,
+				84CB60EA25DFBCCC006BE011 /* ProfessionalJournalListViewController.swift in Sources */,
+				8453815926623EBB00E99FF1 /* CreateObservationTwoViewController.swift in Sources */,
+				842EF62625E3E7F6003B67AB /* ProfessionalMembershipDetailsViewController.swift in Sources */,
+				84947A9125E62D0A00F47B43 /* PDPPlanDetailsViewController.swift in Sources */,
+				84FE04852593C7260019E383 /* ServerClass.swift in Sources */,
+				8453815E2662467F00E99FF1 /* CreateObservationThreeViewController.swift in Sources */,
+				84F13EAF266155C6005A0D92 /* ObservationViewController.swift in Sources */,
+				8451736625950B9300BD7A9E /* FeaturesAndBenefitsViewController.swift in Sources */,
+				84C852FB259CE1B600B80723 /* TabBarViewController.swift in Sources */,
+				84CB613F25DFCD8D006BE011 /* ProfessionalJournalDetailsViewController.swift in Sources */,
+				84DA1F9325D54A4700D5BB82 /* EditProfileViewController.swift in Sources */,
+				8453816326624D7800E99FF1 /* CreateObservationFourViewController.swift in Sources */,
+				8427B2A025DC4C410006FD8B /* ProfessionalDevelopmentDetailsViewController.swift in Sources */,
+				84C852F8259CE0FA00B80723 /* PDPPlanViewController.swift in Sources */,
+				84FE04822593C7260019E383 /* AppDelegate.swift in Sources */,
+				84C852F7259CE0FA00B80723 /* MoreViewController.swift in Sources */,
+				84B7212B259468C4000F329F /* ForgotPasswordViewController.swift in Sources */,
+				8429536A25A381350043CF49 /* CreatePDPPlanViewController.swift in Sources */,
+				8422E4BE2684F2A600952C58 /* WelcomeViewController.swift in Sources */,
+				845B3F9F25DC3F2D0066B7AD /* LessonPlanInfoViewController.swift in Sources */,
+				57B97F5C27006539006F85A5 /* PreviewViewController.swift in Sources */,
+				840F7D2E2604F8390049068E /* SupervisorSignaturePopUpViewController.swift in Sources */,
+				84CB614A25DFD0FD006BE011 /* CreateCollegialMeetingsListViewController.swift in Sources */,
+				84C852F6259CE0FA00B80723 /* LessonPlanViewController.swift in Sources */,
+				84CB613525DFC742006BE011 /* ProfessionalJournalInfoViewController.swift in Sources */,
+				57A6CFCB2721D3AC001E832F /* StatesAndTerritoriesViewController.swift in Sources */,
+				842EF62125E3E599003B67AB /* CreateProfessionalMembershipViewController.swift in Sources */,
+				84B344C925FFBE9F008B4F7F /* SignaturePopUpViewController.swift in Sources */,
+				84FE048C2593C7260019E383 /* ValidationManager.swift in Sources */,
+				84538154266229D300E99FF1 /* ObservationDetailsViewController.swift in Sources */,
+				847852AB2647A5A800BAE9E6 /* APSTReferenceViewController.swift in Sources */,
+				845173602594FA3900BD7A9E /* PrivacyPolicyViewController.swift in Sources */,
+				84CB615525DFD5CF006BE011 /* ProfessionalMembershipListViewController.swift in Sources */,
+				84B72129259468C4000F329F /* ChangePasswordViewController.swift in Sources */,
+				8478A2F926178B1E0049EB07 /* PDPPlanYearViewController.swift in Sources */,
+				84FE048B2593C7260019E383 /* iToast.swift in Sources */,
+				84CB613A25DFCA99006BE011 /* CreateProfessionaJournalViewController.swift in Sources */,
+				84B7212A259468C4000F329F /* SignUpViewController.swift in Sources */,
+				84172ACD2661F7AA00C7FDE2 /* CreateObservationViewController.swift in Sources */,
+				8451736925950D9200BD7A9E /* ContactUsViewController.swift in Sources */,
+				84DF67D725AEB18700BC1C88 /* CreateLessonPlanViewController.swift in Sources */,
+				8451735F2594FA3900BD7A9E /* TermsAndConditionsViewController.swift in Sources */,
+				84FE04842593C7260019E383 /* Internet.swift in Sources */,
+				846D363825948F1D0073FD17 /* HomeViewController.swift in Sources */,
+				845173592594F53300BD7A9E /* AboutUsViewController.swift in Sources */,
+				57A6CFCD2721DE72001E832F /* StatesAndTerritoriesDetailViewController.swift in Sources */,
+				840936B425DB7DF500FE2B6B /* SuccessfullyCreatedPopUpViewController.swift in Sources */,
+				57B97F5A27005492006F85A5 /* InviteSupervisorViewController.swift in Sources */,
+				84CB614525DFCF41006BE011 /* CollegialMeetingsListViewController.swift in Sources */,
+				844BE9DE25948BA700B80BC9 /* SubscriptionViewController.swift in Sources */,
+				844BE9E925948DBA00B80BC9 /* MyCell.swift in Sources */,
+				84947A8C25E624BB00F47B43 /* LessonPlanDetailsViewController.swift in Sources */,
+				8451735A2594F53300BD7A9E /* FAQViewController.swift in Sources */,
+				845173632595086700BD7A9E /* ProfileViewController.swift in Sources */,
+				847C28AE25D522AB00F162BD /* FeaturesAndBenefitsDetailsViewController.swift in Sources */,
+				84FE04832593C7260019E383 /* Constants.swift in Sources */,
+				57DA944A2739254900CF8A27 /* CreateObservationSixViewController.swift in Sources */,
+				84B30EFC2609BAD600E09FA1 /* AddSchoolViewController.swift in Sources */,
+				84FE04882593C7260019E383 /* Extensions.swift in Sources */,
+				8427B29625DC44090006FD8B /* ProfessionalDevelopmentListViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8414B24F259263170088A4E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8414B258259263170088A4E8 /* MyTATests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8414B25A259263170088A4E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8414B263259263170088A4E8 /* MyTAUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8414B255259263170088A4E8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8414B23C259263120088A4E8 /* MyTA */;
+			targetProxy = 8414B254259263170088A4E8 /* PBXContainerItemProxy */;
+		};
+		8414B260259263170088A4E8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8414B23C259263120088A4E8 /* MyTA */;
+			targetProxy = 8414B25F259263170088A4E8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		8414B246259263120088A4E8 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8414B247259263120088A4E8 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		8414B24B259263170088A4E8 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8414B24C259263170088A4E8 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		8414B265259263170088A4E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8414B266259263170088A4E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8414B268259263170088A4E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 44A057D4A45C18B2AAC40C0C /* Pods-MyTA.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MyTA/MyTA.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GR3QS95P94;
+				INFOPLIST_FILE = MyTA/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.myta.myta;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8414B269259263170088A4E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A24B3C7E09CD9B2FDAECE74C /* Pods-MyTA.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MyTA/MyTA.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GR3QS95P94;
+				INFOPLIST_FILE = MyTA/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.myta.myta;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8414B26B259263170088A4E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3B1BF707113D07974293F13D /* Pods-MyTATests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = GR3QS95P94;
+				INFOPLIST_FILE = MyTATests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.testTA.MyTATests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyTA.app/MyTA";
+			};
+			name = Debug;
+		};
+		8414B26C259263170088A4E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A4C5290FE44CBE7D4A58DF76 /* Pods-MyTATests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = GR3QS95P94;
+				INFOPLIST_FILE = MyTATests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.testTA.MyTATests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyTA.app/MyTA";
+			};
+			name = Release;
+		};
+		8414B26E259263170088A4E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 21D4C1738C1069ED1E191A95 /* Pods-MyTA-MyTAUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = GR3QS95P94;
+				INFOPLIST_FILE = MyTAUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.testTA.MyTAUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyTA;
+			};
+			name = Debug;
+		};
+		8414B26F259263170088A4E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1E0493D068805336A3771565 /* Pods-MyTA-MyTAUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = GR3QS95P94;
+				INFOPLIST_FILE = MyTAUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.testTA.MyTAUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=macosx*]" = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyTA;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8414B238259263120088A4E8 /* Build configuration list for PBXProject "MyTA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8414B265259263170088A4E8 /* Debug */,
+				8414B266259263170088A4E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8414B267259263170088A4E8 /* Build configuration list for PBXNativeTarget "MyTA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8414B268259263170088A4E8 /* Debug */,
+				8414B269259263170088A4E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8414B26A259263170088A4E8 /* Build configuration list for PBXNativeTarget "MyTATests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8414B26B259263170088A4E8 /* Debug */,
+				8414B26C259263170088A4E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8414B26D259263170088A4E8 /* Build configuration list for PBXNativeTarget "MyTAUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8414B26E259263170088A4E8 /* Debug */,
+				8414B26F259263170088A4E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8414B235259263120088A4E8 /* Project object */;
+}

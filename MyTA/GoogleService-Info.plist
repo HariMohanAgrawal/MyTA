@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>905371108910-83csioddosi82nv4b9615juan128gtks.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.905371108910-83csioddosi82nv4b9615juan128gtks</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCQWlBNNAf58WQyzfVabfp8LpvrQui6QNM</string>
+	<key>GCM_SENDER_ID</key>
+	<string>905371108910</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.myta.myta</string>
+	<key>PROJECT_ID</key>
+	<string>myta-f5aea</string>
+	<key>STORAGE_BUCKET</key>
+	<string>myta-f5aea.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:905371108910:ios:d6372109d9d04a132e41bf</string>
+</dict>
+</plist>
