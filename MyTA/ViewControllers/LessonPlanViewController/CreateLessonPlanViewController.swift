@@ -732,46 +732,6 @@ extension CreateLessonPlanViewController {
     }
 }
 
-//extension CreateLessonPlanViewController : UITextFieldDelegate {
-//    func textField(_ textField: UITextField, shouldChangeCharactersIn range: NSRange,
-//                   replacementString string: String) -> Bool {
-//        if textField == apstTextField {
-//            if self.myGoalList.count == 3 {
-//                textField.resignFirstResponder()
-//                iToast.show("You can not select more than 3 APST")
-//                return false
-//            }
-//            let placeTextFieldStr = (textField.text as NSString?)?.replacingCharacters(in: range, with: string) ?? string
-//            timer?.invalidate()
-//            timer = Timer.scheduledTimer(
-//                timeInterval: 0.5,
-//                target: self,
-//                selector: #selector(getHints),
-//                userInfo: placeTextFieldStr,
-//                repeats: false)
-//        }
-//        return true
-//    }
-//
-//    @objc func getHints(timer: Timer) {
-//        let userInfo = timer.userInfo as! String
-//        var searchList : [String] = []
-//        searchList = self.goalList.filter{ $0.lowercased().contains(userInfo.lowercased()) }
-//
-//        if searchList.count>0{
-//            //                self.autoCompleteTableView.isHidden = false
-//            self.setupDropDown(arr: searchList,textfield: self.apstTextField)
-//            self.dropDown.reloadAllComponents()
-//        }
-//    }
-//
-//    func textFieldDidEndEditing(_ textField: UITextField) {
-//        if textField == apstTextField {
-//            textField.text = ""
-//        }
-//    }
-//}
-
 extension CreateLessonPlanViewController : UITableViewDataSource, UITableViewDelegate {
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
         return myGoalList.count

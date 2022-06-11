@@ -13,6 +13,7 @@ class ProfessionalDevelopmentDetailsViewController: UIViewController {
     @IBOutlet weak var dateLbl: UILabel!
     @IBOutlet weak var startTimeLbl: UILabel!
     @IBOutlet weak var endTimeLbl: UILabel!
+    @IBOutlet weak var apstLbl: UILabel!
     @IBOutlet weak var summaryLbl: UILabel!
     
     var obj : ProfessionEngagementStruct!
@@ -24,6 +25,7 @@ class ProfessionalDevelopmentDetailsViewController: UIViewController {
         dateLbl.text = obj.date
         startTimeLbl.text = obj.start_time
         endTimeLbl.text = obj.end_time
+        apstLbl.text = obj.add_apst.replacingOccurrences(of:"&amp", with:"\n")
         summaryLbl.text = obj.summary
     }
     
