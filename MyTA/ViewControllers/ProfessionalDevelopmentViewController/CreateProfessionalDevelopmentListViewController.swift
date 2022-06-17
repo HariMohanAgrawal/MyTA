@@ -29,25 +29,35 @@ class CreateProfessionalDevelopmentListViewController: UIViewController, closeAP
     @IBOutlet weak var titleTextField: UITextField!
     @IBOutlet weak var startTimeTextField: UITextField!
     @IBOutlet weak var endTimeTextField: UITextField!
-    @IBOutlet weak var summaryTextView: UITextView!
+    @IBOutlet weak var stateTextField: UITextField!
+    @IBOutlet weak var professionalActivityTextField: UITextField!
     @IBOutlet weak var apstTextField: UITextField!
     @IBOutlet weak var apstTableView: UITableView!
     @IBOutlet weak var apstTableViewHeightConstraints: NSLayoutConstraint!
+    @IBOutlet weak var summaryTextView: UITextView!
 
+    let dropDown = DropDown()
     let timePicker: UIDatePicker = UIDatePicker()
+    var stateList : [String] = []
+    var professionalActivityList : [String] = []
     var obj : ProfessionEngagementStruct!
     var activeTextField : UITextField!
     var myGoalList : [String] = []
     let apstRowHeight = 95
+  
 
     override func viewDidLoad() {
         super.viewDidLoad()  
         
+        self.getStateApi()
+        self.getProfessionalActivityApi()
         if obj != nil {
             headerTitleLbl.text = "Update Professional Engagements"
             titleTextField.text = obj.title
             startTimeTextField.text = obj.start_time
             endTimeTextField.text = obj.end_time
+            stateTextField.text = obj.jurisdiction
+            professionalActivityTextField.text = obj.professional_activity
             summaryTextView.text = obj.summary
             createBtn.setTitle("UPDATE", for: .normal)
             self.myGoalList = obj.add_apst.components(separatedBy: "&amp")
@@ -85,6 +95,108 @@ class CreateProfessionalDevelopmentListViewController: UIViewController, closeAP
         self.navigationController?.pushViewController(viewController, animated: true)
     }
     
+    lazy var dropDowns: [DropDown] = {
+        return [
+            self.dropDown
+        ]
+    }()
+    
+    func setupDropDown(arr:[String],textfield:UITextField) {
+        dropDown.anchorView = textfield.superview
+        dropDown.selectionBackgroundColor = UIColor.lightGray
+        dropDown.bottomOffset = CGPoint(x: 0, y: (textfield.superview?.bounds.height ?? 0) + 10)
+        dropDown.dataSource = arr
+        if textfield == self.stateTextField {
+            for i in 0..<self.stateList.count {
+                if self.stateList[i] == self.stateTextField.text {
+                    dropDown.selectRow(at: i)
+                }
+            }
+        }
+        if textfield == self.professionalActivityTextField {
+            for i in 0..<self.professionalActivityList.count {
+                if self.professionalActivityList[i] == self.professionalActivityTextField.text {
+                    dropDown.selectRow(at: i)
+                }
+            }
+        }
+        dropDown.show()
+        dropDown.selectionAction = { [unowned self] (index, item) in
+            if textfield == self.stateTextField {
+                self.stateTextField.text = item
+            }
+            if textfield == self.professionalActivityTextField {
+                self.professionalActivityTextField.text = item
+            }
+        }
+    }
+    
+    @IBAction func selectStateBtnTap(_ sender: Any) {
+        self.setupDropDown(arr: stateList, textfield: self.stateTextField)
+    }
+    
+    @IBAction func selectProfessionalActivityBtnTap(_ sender: Any) {
+        self.setupDropDown(arr: professionalActivityList, textfield: self.professionalActivityTextField)
+    }
+    
+    func getStateApi() {
+        if Reachability.isConnectedToNetwork() {
+            showProgressOnView(self.view)
+            ServerClass.sharedInstance.getRequestWithUrlParameters([:], path: BASE_URL + PROJECT_URL.STATE_API, successBlock: { (json) in
+                print(json)
+                hideAllProgressOnView(self.view)
+                let success = json["success"].stringValue
+                if success  == "true"  {
+                    self.stateList.removeAll()
+                    for i in 0..<json["data"].count {
+                        self.stateList.append(json["data"][i]["name"].stringValue)
+                    }
+                }
+                else {
+                    iToast.show(json["message"].stringValue)
+                    if json["status"].stringValue == "Subscription Expired" {
+                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+                    }
+                }
+            }, errorBlock: { (NSError) in
+                iToast.show(kUnexpectedErrorAlertString)
+                hideAllProgressOnView(self.view)
+            })
+        }
+        else{
+            iToast.show("Please Check internet connection")
+        }
+    }
+    
+    func getProfessionalActivityApi() {
+        if Reachability.isConnectedToNetwork() {
+            showProgressOnView(self.view)
+            ServerClass.sharedInstance.getRequestWithUrlParameters([:], path: BASE_URL + PROJECT_URL.PROFESSIONAL_ACTIVITY_API, successBlock: { (json) in
+                print(json)
+                hideAllProgressOnView(self.view)
+                let success = json["success"].stringValue
+                if success  == "true"  {
+                    self.professionalActivityList.removeAll()
+                    for i in 0..<json["data"].count {
+                        self.professionalActivityList.append(json["data"][i]["name"].stringValue)
+                    }
+                }
+                else {
+                    iToast.show(json["message"].stringValue)
+                    if json["status"].stringValue == "Subscription Expired" {
+                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+                    }
+                }
+            }, errorBlock: { (NSError) in
+                iToast.show(kUnexpectedErrorAlertString)
+                hideAllProgressOnView(self.view)
+            })
+        }
+        else{
+            iToast.show("Please Check internet connection")
+        }
+    }
+    
     @IBAction func createBtnTap(_ sender: Any) {
         if (titleTextField.text?.isEmpty)! {
             iToast.show("Please enter title")
@@ -94,6 +206,12 @@ class CreateProfessionalDevelopmentListViewController: UIViewController, closeAP
         }
         else if (endTimeTextField.text?.isEmpty)! {
             iToast.show("Please enter end time")
+        }
+        else if (stateTextField.text?.isEmpty)! {
+            iToast.show("Please select state / territory")
+        }
+        else if (professionalActivityTextField.text?.isEmpty)! {
+            iToast.show("Please select professional activity")
         }
         else if self.myGoalList.count == 0 {
             iToast.show("Please enter Teaching Standard")
@@ -121,6 +239,8 @@ class CreateProfessionalDevelopmentListViewController: UIViewController, closeAP
                 "date" : Date().toString(dateFormat: "dd-MM-yyyy"),
                 "start_time" : startTimeTextField.text!,
                 "end_time" : endTimeTextField.text!,
+                "jurisdiction" : stateTextField.text!,
+                "professional_activity" : professionalActivityTextField.text!,
                 "add_apst" : goalStr,
                 "summary" : summaryTextView.text!
             ]

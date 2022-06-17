@@ -10,9 +10,10 @@ import UIKit
 
 class ProfessionalDevelopmentDetailsViewController: UIViewController {
     @IBOutlet weak var professionalTitleLbl: UILabel!
-    @IBOutlet weak var dateLbl: UILabel!
     @IBOutlet weak var startTimeLbl: UILabel!
     @IBOutlet weak var endTimeLbl: UILabel!
+    @IBOutlet weak var stateLbl: UILabel!
+    @IBOutlet weak var professionalActivityLbl: UILabel!
     @IBOutlet weak var apstLbl: UILabel!
     @IBOutlet weak var summaryLbl: UILabel!
     
@@ -22,9 +23,10 @@ class ProfessionalDevelopmentDetailsViewController: UIViewController {
         super.viewDidLoad()
         
         professionalTitleLbl.text = obj.title
-        dateLbl.text = obj.date
         startTimeLbl.text = obj.start_time
         endTimeLbl.text = obj.end_time
+        stateLbl.text = obj.jurisdiction
+        professionalActivityLbl.text = obj.professional_activity
         apstLbl.text = obj.add_apst.replacingOccurrences(of:"&amp", with:"\n")
         summaryLbl.text = obj.summary
     }

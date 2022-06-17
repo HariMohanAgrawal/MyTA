@@ -7,6 +7,7 @@
 //
 
 import UIKit
+import CoreMedia
 
 struct ProfessionEngagementStruct {
     var id : String!
@@ -18,6 +19,8 @@ struct ProfessionEngagementStruct {
     var user_id : String!
     var created_on : String!
     var add_apst : String!
+    var jurisdiction : String!
+    var professional_activity : String!
 }
  
 class ProfessionalDevelopmentTableViewCell: UITableViewCell {
@@ -54,7 +57,7 @@ class ProfessionalDevelopmentListViewController: UIViewController {
                     self.listArr.removeAll()
                     for i in 0..<json["data"].count {
                         let data = json["data"][i]
-                        self.listArr.append(ProfessionEngagementStruct.init(id: data["id"].stringValue, title: data["title"].stringValue, date: data["date"].stringValue, start_time: data["start_time"].stringValue, end_time: data["end_time"].stringValue, summary: data["summary"].stringValue, user_id: data["user_id"].stringValue, created_on: data["created_on"].stringValue, add_apst: data["add_apst"].stringValue))
+                        self.listArr.append(ProfessionEngagementStruct.init(id: data["id"].stringValue, title: data["title"].stringValue, date: data["date"].stringValue, start_time: data["start_time"].stringValue, end_time: data["end_time"].stringValue, summary: data["summary"].stringValue, user_id: data["user_id"].stringValue, created_on: data["created_on"].stringValue, add_apst: data["add_apst"].stringValue, jurisdiction: data["jurisdiction"].stringValue, professional_activity: data["professional_activity"].stringValue))
                     }
                     self.tblView.reloadData()
                 }

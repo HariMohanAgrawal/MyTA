@@ -121,6 +121,7 @@ struct PROJECT_URL {
     static let PROFESSIONAL_MEMBERSHIP_API = "api/main/professional_membership_list"
     
     static let STATE_API = "api/main/state_list"
+    static let PROFESSIONAL_ACTIVITY_API = "api/main/professional_activity_list"
     static let SCHOOL_API = "api/auth/school_list"
     static let SUPERVISOR_LIST_API = "api/main/users_list"
     static let SUPERVISOR_WORK_LOCATION_API = "api/main/supervisors_work_location_list"
