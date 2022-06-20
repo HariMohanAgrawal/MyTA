@@ -9,31 +9,14 @@
 import UIKit
 import DropDown
 
-class CreateProfessionalDevelopmentListViewController: UIViewController, closeAPST {
-    func closeAPST(list: [String]) {
-        self.myGoalList = list
-        self.apstTableViewHeightConstraints.constant = CGFloat(self.myGoalList.count * apstRowHeight)
-        if self.myGoalList.count == 0 {
-            apstTableView.isHidden = true
-        }
-        else {
-            apstTableView.isHidden = false
-        }
-        self.apstTextField.text = ""
-        self.apstTableView.reloadData()
-    }
-    
+class CreateProfessionalDevelopmentListViewController: UIViewController {
     @IBOutlet weak var backBtn: UIButton!
     @IBOutlet weak var createBtn: UIButton!
     @IBOutlet weak var headerTitleLbl: UILabel!
     @IBOutlet weak var titleTextField: UITextField!
-    @IBOutlet weak var startTimeTextField: UITextField!
-    @IBOutlet weak var endTimeTextField: UITextField!
+    @IBOutlet weak var durationTextField: UITextField!
     @IBOutlet weak var stateTextField: UITextField!
     @IBOutlet weak var professionalActivityTextField: UITextField!
-    @IBOutlet weak var apstTextField: UITextField!
-    @IBOutlet weak var apstTableView: UITableView!
-    @IBOutlet weak var apstTableViewHeightConstraints: NSLayoutConstraint!
     @IBOutlet weak var summaryTextView: UITextView!
 
     let dropDown = DropDown()
@@ -41,35 +24,23 @@ class CreateProfessionalDevelopmentListViewController: UIViewController, closeAP
     var stateList : [String] = []
     var professionalActivityList : [String] = []
     var obj : ProfessionEngagementStruct!
-    var activeTextField : UITextField!
-    var myGoalList : [String] = []
-    let apstRowHeight = 95
-  
 
     override func viewDidLoad() {
         super.viewDidLoad()  
         
         self.getStateApi()
         self.getProfessionalActivityApi()
+        
+       // self.customizeDropDown()
+        
         if obj != nil {
             headerTitleLbl.text = "Update Professional Engagements"
             titleTextField.text = obj.title
-            startTimeTextField.text = obj.start_time
-            endTimeTextField.text = obj.end_time
+            durationTextField.text = ""
             stateTextField.text = obj.jurisdiction
             professionalActivityTextField.text = obj.professional_activity
             summaryTextView.text = obj.summary
             createBtn.setTitle("UPDATE", for: .normal)
-            self.myGoalList = obj.add_apst.components(separatedBy: "&amp")
-        }
-        
-        self.apstTableViewHeightConstraints.constant = CGFloat(self.myGoalList.count * apstRowHeight)
-        
-        if self.myGoalList.count == 0 {
-            apstTableView.isHidden = true
-        }
-        else {
-            apstTableView.isHidden = false
         }
     }
     
@@ -77,24 +48,22 @@ class CreateProfessionalDevelopmentListViewController: UIViewController, closeAP
         self.navigationController?.popViewController(animated: true)
     }
     
-    @IBAction func startTimeBtnTap(_ sender: Any) {
-        activeTextField = startTimeTextField
+    @IBAction func durationBtnTap(_ sender: Any) {
         self.createTimePicker()
     }
-    
-    @IBAction func endTimeBtnTap(_ sender: Any) {
-        activeTextField = endTimeTextField
-        self.createTimePicker()
+   
+    func customizeDropDown() {
+        dropDowns.forEach {
+            /*** FOR CUSTOM CELLS ***/
+            $0.cellNib = UINib(nibName: "MyCell", bundle: nil)
+            $0.customCellConfiguration = { (index: Index, item: String, cell: DropDownCell) -> Void in
+                guard cell is MyCell else { return }
+                // Setup your custom UI components
+                cell.optionLabel.numberOfLines = 0
+                cell.optionLabel.lineBreakMode = .byWordWrapping
+            }
+        }
     }
-    
-    @IBAction func apstBtnTap(_ sender: Any) {
-        let viewController = UIStoryboard.aPSTReferenceViewController()
-        viewController.showCheckBoxBool = true
-        viewController.list = self.myGoalList
-        viewController.delegate = self
-        self.navigationController?.pushViewController(viewController, animated: true)
-    }
-    
     lazy var dropDowns: [DropDown] = {
         return [
             self.dropDown
@@ -104,9 +73,11 @@ class CreateProfessionalDevelopmentListViewController: UIViewController, closeAP
     func setupDropDown(arr:[String],textfield:UITextField) {
         dropDown.anchorView = textfield.superview
         dropDown.selectionBackgroundColor = UIColor.lightGray
-        dropDown.bottomOffset = CGPoint(x: 0, y: (textfield.superview?.bounds.height ?? 0) + 10)
+        dropDown.bottomOffset = CGPoint(x: 0, y:(dropDown.anchorView?.plainView.bounds.height)!)
+        dropDown.direction = .bottom
         dropDown.dataSource = arr
         if textfield == self.stateTextField {
+            //dropDown.cellHeight = 44
             for i in 0..<self.stateList.count {
                 if self.stateList[i] == self.stateTextField.text {
                     dropDown.selectRow(at: i)
@@ -114,6 +85,7 @@ class CreateProfessionalDevelopmentListViewController: UIViewController, closeAP
             }
         }
         if textfield == self.professionalActivityTextField {
+            //dropDown.cellHeight = 70
             for i in 0..<self.professionalActivityList.count {
                 if self.professionalActivityList[i] == self.professionalActivityTextField.text {
                     dropDown.selectRow(at: i)
@@ -136,7 +108,12 @@ class CreateProfessionalDevelopmentListViewController: UIViewController, closeAP
     }
     
     @IBAction func selectProfessionalActivityBtnTap(_ sender: Any) {
-        self.setupDropDown(arr: professionalActivityList, textfield: self.professionalActivityTextField)
+        if (stateTextField.text?.isEmpty)! {
+            iToast.show("Please select state / territory")
+        }
+        else {
+            self.setupDropDown(arr: professionalActivityList, textfield: self.professionalActivityTextField)
+        }
     }
     
     func getStateApi() {
@@ -201,26 +178,14 @@ class CreateProfessionalDevelopmentListViewController: UIViewController, closeAP
         if (titleTextField.text?.isEmpty)! {
             iToast.show("Please enter title")
         }
-        else if (startTimeTextField.text?.isEmpty)! {
-            iToast.show("Please enter start time")
-        }
-        else if (endTimeTextField.text?.isEmpty)! {
-            iToast.show("Please enter end time")
-        }
         else if (stateTextField.text?.isEmpty)! {
             iToast.show("Please select state / territory")
         }
         else if (professionalActivityTextField.text?.isEmpty)! {
             iToast.show("Please select professional activity")
         }
-        else if self.myGoalList.count == 0 {
-            iToast.show("Please enter Teaching Standard")
-        }
-        else if self.myGoalList.count < 1 {
-            iToast.show("Please select at least 1 Teaching Standard")
-        }
-        else if self.myGoalList.count > 3 {
-            iToast.show("You can not select more than 3 Teaching Standard")
+        else if (durationTextField.text?.isEmpty)! {
+            iToast.show("Please enter duration")
         }
         else if (summaryTextView.text?.isEmpty)! {
             iToast.show("Please enter Summary of Activity")
@@ -228,20 +193,14 @@ class CreateProfessionalDevelopmentListViewController: UIViewController, closeAP
         else if Reachability.isConnectedToNetwork() {
             showProgressOnView(self.view)
             
-            var goalStr = ""
-            for apst in self.myGoalList {
-                goalStr = goalStr + apst + "&amp"
-            }
-            goalStr.removeLast(4)
-            
             var param1:[String:String] = [
                 "title" : titleTextField.text!,
                 "date" : Date().toString(dateFormat: "dd-MM-yyyy"),
-                "start_time" : startTimeTextField.text!,
-                "end_time" : endTimeTextField.text!,
+                "start_time" : durationTextField.text!,
+                "end_time" : "",
                 "jurisdiction" : stateTextField.text!,
                 "professional_activity" : professionalActivityTextField.text!,
-                "add_apst" : goalStr,
+                "add_apst" : "",
                 "summary" : summaryTextView.text!
             ]
 
@@ -302,17 +261,16 @@ extension CreateProfessionalDevelopmentListViewController {
         let spaceButton = UIBarButtonItem(barButtonSystemItem: .flexibleSpace, target: nil, action: nil)
         toolBar.setItems([spaceButton, doneButton], animated: false)
         toolBar.isUserInteractionEnabled = true
-        
-        activeTextField?.inputView = timePicker
-        activeTextField?.inputAccessoryView = toolBar
-        activeTextField?.becomeFirstResponder()
+        durationTextField?.inputView = timePicker
+        durationTextField?.inputAccessoryView = toolBar
+        durationTextField?.becomeFirstResponder()
     }
     
     //MARK: Done Picker Method
     @objc func doneTimePicker() {
         let formatter = DateFormatter()
         formatter.dateFormat = "hh:mm"
-        activeTextField?.resignFirstResponder() 
+        durationTextField?.resignFirstResponder()
         timePicker.removeFromSuperview()
     }
     
@@ -322,36 +280,16 @@ extension CreateProfessionalDevelopmentListViewController {
         dateFormatter.dateFormat = "hh:mm"
         let selectedDate = dateFormatter.string(from: sender.date)
         print("Selected value \(selectedDate)")
-        activeTextField?.text = selectedDate
+        durationTextField?.text = selectedDate
     }
 }
 
-extension CreateProfessionalDevelopmentListViewController : UITableViewDataSource, UITableViewDelegate {
-    func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
-        return myGoalList.count
-    }
-    
-    func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-        let cell = apstTableView.dequeueReusableCell(withIdentifier: "APSTTableViewCell") as! APSTTableViewCell
-        cell.lblTitle.text = self.myGoalList[indexPath.row]
-        cell.crossBtn.tag = indexPath.row
-        cell.crossBtn.addTarget(self, action: #selector(crossBtnTap), for: .touchUpInside)
-        return cell
-    }
-    
-    func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat {
-        return CGFloat(apstRowHeight)
-    }
-    
-    @objc func crossBtnTap(sender : UIButton) {
-        self.myGoalList.remove(at: sender.tag)
-        self.apstTableViewHeightConstraints.constant = CGFloat(self.myGoalList.count * apstRowHeight)
-        if self.myGoalList.count == 0 {
-            apstTableView.isHidden = true
+extension CreateProfessionalDevelopmentListViewController : UITextViewDelegate {
+    func textView(_ textView: UITextView, shouldChangeTextIn range: NSRange, replacementText text: String) -> Bool {
+        if textView == summaryTextView {
+            let isAtLimit = textView.text.count + text.count <= 200
+            return isAtLimit
         }
-        else {
-            apstTableView.isHidden = false
-        }
-        self.apstTableView.reloadData()
+        return true
     }
 }

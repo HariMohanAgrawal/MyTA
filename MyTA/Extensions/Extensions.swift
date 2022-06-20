@@ -110,6 +110,9 @@ extension UIStoryboard {
     class func professionalDevelopmentDetailsViewController() -> ProfessionalDevelopmentDetailsViewController {
         return mainStoryBoard().instantiateViewController(withIdentifier: "ProfessionalDevelopmentDetailsViewController") as! ProfessionalDevelopmentDetailsViewController
     }
+    class func professionalDevelopmentInfoPopUpViewController() -> ProfessionalDevelopmentInfoPopUpViewController {
+        return mainStoryBoard().instantiateViewController(withIdentifier: "ProfessionalDevelopmentInfoPopUpViewController") as! ProfessionalDevelopmentInfoPopUpViewController
+    }
     class func professionalJournalListViewController() -> ProfessionalJournalListViewController {
         return mainStoryBoard().instantiateViewController(withIdentifier: "ProfessionalJournalListViewController") as! ProfessionalJournalListViewController
     }

@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		0D3382E4AEB8C56B815F1E8C /* Pods_MyTA.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 346079DB6291DB8126A7F34D /* Pods_MyTA.framework */; };
 		571098A6279FE879008636A0 /* p1.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 571098A5279FE879008636A0 /* p1.pdf */; };
+		578CF8BE2860EEEF00E2120B /* ProfessionalDevelopmentInfoPopUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 578CF8BD2860EEEF00E2120B /* ProfessionalDevelopmentInfoPopUpViewController.swift */; };
 		57A6CFCB2721D3AC001E832F /* StatesAndTerritoriesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57A6CFCA2721D3AC001E832F /* StatesAndTerritoriesViewController.swift */; };
 		57A6CFCD2721DE72001E832F /* StatesAndTerritoriesDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57A6CFCC2721DE72001E832F /* StatesAndTerritoriesDetailViewController.swift */; };
 		57B97F5A27005492006F85A5 /* InviteSupervisorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57B97F5927005492006F85A5 /* InviteSupervisorViewController.swift */; };
@@ -110,6 +111,7 @@
 		3B1BF707113D07974293F13D /* Pods-MyTATests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyTATests.debug.xcconfig"; path = "Target Support Files/Pods-MyTATests/Pods-MyTATests.debug.xcconfig"; sourceTree = "<group>"; };
 		44A057D4A45C18B2AAC40C0C /* Pods-MyTA.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyTA.debug.xcconfig"; path = "Target Support Files/Pods-MyTA/Pods-MyTA.debug.xcconfig"; sourceTree = "<group>"; };
 		571098A5279FE879008636A0 /* p1.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = p1.pdf; sourceTree = "<group>"; };
+		578CF8BD2860EEEF00E2120B /* ProfessionalDevelopmentInfoPopUpViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfessionalDevelopmentInfoPopUpViewController.swift; sourceTree = "<group>"; };
 		57A6CFCA2721D3AC001E832F /* StatesAndTerritoriesViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StatesAndTerritoriesViewController.swift; sourceTree = "<group>"; };
 		57A6CFCC2721DE72001E832F /* StatesAndTerritoriesDetailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StatesAndTerritoriesDetailViewController.swift; sourceTree = "<group>"; };
 		57B97F5927005492006F85A5 /* InviteSupervisorViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = InviteSupervisorViewController.swift; sourceTree = "<group>"; };
@@ -307,6 +309,7 @@
 				8427B29525DC44090006FD8B /* ProfessionalDevelopmentListViewController.swift */,
 				8427B29A25DC48A50006FD8B /* CreateProfessionalDevelopmentListViewController.swift */,
 				8427B29F25DC4C410006FD8B /* ProfessionalDevelopmentDetailsViewController.swift */,
+				578CF8BD2860EEEF00E2120B /* ProfessionalDevelopmentInfoPopUpViewController.swift */,
 			);
 			path = ProfessionalDevelopmentViewController;
 			sourceTree = "<group>";
@@ -875,6 +878,7 @@
 				84CB60EA25DFBCCC006BE011 /* ProfessionalJournalListViewController.swift in Sources */,
 				8453815926623EBB00E99FF1 /* CreateObservationTwoViewController.swift in Sources */,
 				842EF62625E3E7F6003B67AB /* ProfessionalMembershipDetailsViewController.swift in Sources */,
+				578CF8BE2860EEEF00E2120B /* ProfessionalDevelopmentInfoPopUpViewController.swift in Sources */,
 				84947A9125E62D0A00F47B43 /* PDPPlanDetailsViewController.swift in Sources */,
 				84FE04852593C7260019E383 /* ServerClass.swift in Sources */,
 				8453815E2662467F00E99FF1 /* CreateObservationThreeViewController.swift in Sources */,

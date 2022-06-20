@@ -28,14 +28,20 @@ class ProfessionalDevelopmentTableViewCell: UITableViewCell {
     @IBOutlet weak var dateTimeLbl: UILabel!
 }
 
-class ProfessionalDevelopmentListViewController: UIViewController {
+class ProfessionalDevelopmentListViewController: UIViewController, closeProfessionalDevelopmentInfoPopUpTransparent {
+    func closePopUpView() {
+        
+    }
+    
     @IBOutlet weak var backBtn: UIButton!
     @IBOutlet weak var tblView: UITableView!
+    @IBOutlet weak var emptyLbl: UILabel!
     var listArr : [ProfessionEngagementStruct] = []
 
     override func viewDidLoad() {
         super.viewDidLoad()  
         
+        emptyLbl.isHidden = true
         tblView.tableFooterView = UIView() 
         tblView.reloadData()
     }
@@ -59,6 +65,14 @@ class ProfessionalDevelopmentListViewController: UIViewController {
                         let data = json["data"][i]
                         self.listArr.append(ProfessionEngagementStruct.init(id: data["id"].stringValue, title: data["title"].stringValue, date: data["date"].stringValue, start_time: data["start_time"].stringValue, end_time: data["end_time"].stringValue, summary: data["summary"].stringValue, user_id: data["user_id"].stringValue, created_on: data["created_on"].stringValue, add_apst: data["add_apst"].stringValue, jurisdiction: data["jurisdiction"].stringValue, professional_activity: data["professional_activity"].stringValue))
                     }
+                    
+                    if self.listArr.count > 0 {
+                        self.emptyLbl.isHidden = true
+                    }
+                    else {
+                        self.emptyLbl.isHidden = false  
+                    }
+                    
                     self.tblView.reloadData()
                 }
                 else {
@@ -83,6 +97,13 @@ class ProfessionalDevelopmentListViewController: UIViewController {
     
     @IBAction func backBtnTap(_ sender: Any) {
         self.navigationController?.popViewController(animated: true)
+    }
+    
+    @IBAction func infoBtnTap(_ sender: Any) {
+        let vc = UIStoryboard.professionalDevelopmentInfoPopUpViewController()
+        vc.modalPresentationStyle = .overFullScreen
+        vc.delegate = self
+        self.present(vc, animated: false)
     }
 }
 
