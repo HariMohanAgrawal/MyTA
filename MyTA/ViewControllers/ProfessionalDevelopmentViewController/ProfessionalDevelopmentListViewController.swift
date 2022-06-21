@@ -91,6 +91,10 @@ class ProfessionalDevelopmentListViewController: UIViewController, closeProfessi
         }
     }
     
+    @IBAction func previewBtnTap(_ sender: Any) {
+        self.navigationController?.pushViewController(UIStoryboard.previewViewController(), animated: true)
+    }
+    
     @IBAction func createProfessionalDevelopmentBtnTap(_ sender: Any) {
         self.navigationController?.pushViewController(UIStoryboard.createProfessionalDevelopmentListViewController(), animated: true)
     }
@@ -115,7 +119,7 @@ extension ProfessionalDevelopmentListViewController : UITableViewDataSource , UI
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let cell = tableView.dequeueReusableCell(withIdentifier: "ProfessionalDevelopmentTableViewCell") as! ProfessionalDevelopmentTableViewCell
         cell.professionalTitleLbl.text = self.listArr[indexPath.row].title
-        cell.dateTimeLbl.text = "\(self.listArr[indexPath.row].date ?? "")        |        \(self.listArr[indexPath.row].start_time ?? "")  -  \(self.listArr[indexPath.row].end_time ?? "")"
+        cell.dateTimeLbl.text = "\(self.listArr[indexPath.row].date ?? "")        |        \(self.listArr[indexPath.row].start_time ?? "")"
         return cell
     }
     

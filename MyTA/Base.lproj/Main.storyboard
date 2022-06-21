@@ -8448,13 +8448,13 @@ Start by selecting the + button to add</string>
                                 <rect key="frame" x="0.0" y="0.0" width="428" height="94"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="My Professional Engagements" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aGU-Up-axi">
-                                        <rect key="frame" x="92.000000000000014" y="58" width="244.33333333333337" height="21"/>
+                                        <rect key="frame" x="107.66666666666667" y="55" width="212.66666666666663" height="24"/>
                                         <fontDescription key="fontDescription" name="RobotoCondensed-Bold" family="Roboto Condensed" pointSize="18"/>
                                         <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="OLA-l3-YOc">
-                                        <rect key="frame" x="10" y="51" width="35" height="35"/>
+                                        <rect key="frame" x="10" y="49.666666666666657" width="35" height="35"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="35" id="8RU-BB-92M"/>
                                             <constraint firstAttribute="height" constant="35" id="RGK-7G-y9F"/>
@@ -8465,7 +8465,7 @@ Start by selecting the + button to add</string>
                                         </connections>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BeE-pz-aet">
-                                        <rect key="frame" x="373" y="51" width="35" height="35"/>
+                                        <rect key="frame" x="333" y="49.666666666666657" width="35" height="35"/>
                                         <constraints>
                                             <constraint firstAttribute="height" constant="35" id="BUq-iB-qDu"/>
                                             <constraint firstAttribute="width" constant="35" id="lGx-Lt-mIh"/>
@@ -8476,15 +8476,37 @@ Start by selecting the + button to add</string>
                                             <action selector="infoBtnTap:" destination="lmo-qU-gRa" eventType="touchUpInside" id="rnk-X1-jED"/>
                                         </connections>
                                     </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jrJ-7J-KxO">
+                                        <rect key="frame" x="378" y="44" width="30" height="30"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="30" id="Z0n-LI-hkf"/>
+                                            <constraint firstAttribute="height" constant="30" id="bxl-O9-Fwf"/>
+                                        </constraints>
+                                        <state key="normal" image="header-standard"/>
+                                        <connections>
+                                            <action selector="previewBtnTap:" destination="lmo-qU-gRa" eventType="touchUpInside" id="0uM-td-Yp5"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="View" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Yx0-NT-Zh8">
+                                        <rect key="frame" x="380" y="74" width="26.333333333333314" height="18.666666666666671"/>
+                                        <fontDescription key="fontDescription" name="RobotoCondensed-Bold" family="Roboto Condensed" pointSize="14"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
                                 </subviews>
                                 <color key="backgroundColor" red="0.050980392159999999" green="0.58039215690000001" blue="0.5568627451" alpha="1" colorSpace="calibratedRGB"/>
                                 <constraints>
                                     <constraint firstItem="OLA-l3-YOc" firstAttribute="leading" secondItem="sLG-kn-QZ0" secondAttribute="leading" constant="10" id="17i-n2-zf4"/>
+                                    <constraint firstAttribute="trailing" secondItem="jrJ-7J-KxO" secondAttribute="trailing" constant="20" id="2a9-d0-RBd"/>
+                                    <constraint firstItem="jrJ-7J-KxO" firstAttribute="centerY" secondItem="BeE-pz-aet" secondAttribute="centerY" constant="-8" id="5N3-i0-bhV"/>
                                     <constraint firstAttribute="bottom" secondItem="aGU-Up-axi" secondAttribute="bottom" constant="15" id="7ik-aq-NFH"/>
+                                    <constraint firstAttribute="trailing" secondItem="jrJ-7J-KxO" secondAttribute="trailing" constant="20" id="HRI-GR-E1R"/>
+                                    <constraint firstItem="Yx0-NT-Zh8" firstAttribute="top" secondItem="jrJ-7J-KxO" secondAttribute="bottom" id="HYU-1s-izb"/>
                                     <constraint firstItem="OLA-l3-YOc" firstAttribute="centerY" secondItem="aGU-Up-axi" secondAttribute="centerY" id="NFj-24-IIl"/>
+                                    <constraint firstItem="Yx0-NT-Zh8" firstAttribute="centerX" secondItem="jrJ-7J-KxO" secondAttribute="centerX" id="TXE-WP-VwR"/>
                                     <constraint firstItem="BeE-pz-aet" firstAttribute="centerY" secondItem="OLA-l3-YOc" secondAttribute="centerY" id="VPG-vn-Sf1"/>
                                     <constraint firstItem="aGU-Up-axi" firstAttribute="centerX" secondItem="sLG-kn-QZ0" secondAttribute="centerX" id="bax-Zt-wDb"/>
-                                    <constraint firstAttribute="trailing" secondItem="BeE-pz-aet" secondAttribute="trailing" constant="20" id="cFO-D8-FPS"/>
+                                    <constraint firstItem="jrJ-7J-KxO" firstAttribute="leading" secondItem="BeE-pz-aet" secondAttribute="trailing" constant="10" id="kKm-0q-1uC"/>
                                     <constraint firstAttribute="height" constant="94" id="yeJ-bG-a4x"/>
                                 </constraints>
                             </view>
@@ -8506,16 +8528,16 @@ Start by selecting the + button to add</string>
                                                     <rect key="frame" x="20" y="2" width="388" height="86"/>
                                                     <subviews>
                                                         <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="alt-j0-nj2">
-                                                            <rect key="frame" x="20" y="10" width="348" height="40"/>
+                                                            <rect key="frame" x="20" y="10" width="348" height="45"/>
                                                             <subviews>
                                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="online training - anaphylaxis update" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8tF-YX-UhB">
-                                                                    <rect key="frame" x="0.0" y="0.0" width="348" height="18.666666666666668"/>
+                                                                    <rect key="frame" x="0.0" y="0.0" width="348" height="21.333333333333332"/>
                                                                     <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="16"/>
                                                                     <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                     <nil key="highlightedColor"/>
                                                                 </label>
                                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="24-12-2020    |    2:00 Hr" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="M2O-va-eAi">
-                                                                    <rect key="frame" x="0.0" y="23.666666666666664" width="348" height="16.333333333333336"/>
+                                                                    <rect key="frame" x="0.0" y="26.333333333333336" width="348" height="18.666666666666664"/>
                                                                     <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="14"/>
                                                                     <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                     <nil key="highlightedColor"/>
@@ -8597,7 +8619,7 @@ Start by selecting the + button to add</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="VEF-Tm-cea" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="5301" y="2111"/>
+            <point key="canvasLocation" x="5300.467289719626" y="2110.3671706263499"/>
         </scene>
         <!--Create Professional Development List View Controller-->
         <scene sceneID="9OB-2g-lRV">
@@ -8627,13 +8649,34 @@ Start by selecting the + button to add</string>
                                         <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <nil key="highlightedColor"/>
                                     </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="VR8-s8-7vN">
+                                        <rect key="frame" x="378" y="44" width="30" height="30"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="30" id="2Ee-eu-RS0"/>
+                                            <constraint firstAttribute="height" constant="30" id="R5Q-ok-cC5"/>
+                                        </constraints>
+                                        <state key="normal" image="header-standard"/>
+                                        <connections>
+                                            <action selector="previewBtnTap:" destination="1l1-CG-zw1" eventType="touchUpInside" id="Unr-kQ-FjA"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="View" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Jhu-ca-0Wd">
+                                        <rect key="frame" x="380" y="74" width="26.333333333333314" height="18.666666666666671"/>
+                                        <fontDescription key="fontDescription" name="RobotoCondensed-Bold" family="Roboto Condensed" pointSize="14"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
                                 </subviews>
                                 <color key="backgroundColor" red="0.050980392159999999" green="0.58039215690000001" blue="0.5568627451" alpha="1" colorSpace="calibratedRGB"/>
                                 <constraints>
                                     <constraint firstItem="0Th-oE-qc6" firstAttribute="leading" secondItem="Yhb-0R-WbA" secondAttribute="leading" constant="10" id="ANC-hX-kUF"/>
+                                    <constraint firstAttribute="trailing" secondItem="VR8-s8-7vN" secondAttribute="trailing" constant="20" id="KGs-3s-12C"/>
                                     <constraint firstAttribute="bottom" secondItem="jCA-6z-H5T" secondAttribute="bottom" constant="15" id="QiX-x7-KCx"/>
                                     <constraint firstItem="jCA-6z-H5T" firstAttribute="centerX" secondItem="Yhb-0R-WbA" secondAttribute="centerX" id="UXf-QB-VGn"/>
+                                    <constraint firstItem="Jhu-ca-0Wd" firstAttribute="centerX" secondItem="VR8-s8-7vN" secondAttribute="centerX" id="XPM-09-ovM"/>
                                     <constraint firstAttribute="height" constant="94" id="cZk-b4-R3q"/>
+                                    <constraint firstItem="VR8-s8-7vN" firstAttribute="centerY" secondItem="0Th-oE-qc6" secondAttribute="centerY" constant="-8" id="htM-WC-rRp"/>
+                                    <constraint firstItem="Jhu-ca-0Wd" firstAttribute="top" secondItem="VR8-s8-7vN" secondAttribute="bottom" id="kPm-cU-ZV8"/>
                                     <constraint firstItem="0Th-oE-qc6" firstAttribute="centerY" secondItem="jCA-6z-H5T" secondAttribute="centerY" id="sZD-ej-6q9"/>
                                 </constraints>
                             </view>
@@ -9003,7 +9046,7 @@ Start by selecting the + button to add</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="fg1-Gt-DjB" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="5928" y="2112"/>
+            <point key="canvasLocation" x="5927.1028037383176" y="2111.6630669546439"/>
         </scene>
         <!--Professional Development Details View Controller-->
         <scene sceneID="tG8-nU-0Wa">
@@ -9017,7 +9060,7 @@ Start by selecting the + button to add</string>
                                 <rect key="frame" x="0.0" y="0.0" width="428" height="94"/>
                                 <subviews>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wl3-Az-76f">
-                                        <rect key="frame" x="10" y="51" width="35" height="35"/>
+                                        <rect key="frame" x="10" y="49.666666666666657" width="35" height="35"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="35" id="7wF-Kj-IV1"/>
                                             <constraint firstAttribute="height" constant="35" id="sN6-Fd-FlC"/>
@@ -9028,13 +9071,13 @@ Start by selecting the + button to add</string>
                                         </connections>
                                     </button>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="My Professional Engagements" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hhN-dN-GJg">
-                                        <rect key="frame" x="92.000000000000014" y="58" width="244.33333333333337" height="21"/>
+                                        <rect key="frame" x="107.66666666666667" y="55" width="212.66666666666663" height="24"/>
                                         <fontDescription key="fontDescription" name="RobotoCondensed-Bold" family="Roboto Condensed" pointSize="18"/>
                                         <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zUU-mv-gHS">
-                                        <rect key="frame" x="378" y="53.666666666666657" width="30" height="30"/>
+                                        <rect key="frame" x="378" y="52" width="30" height="30"/>
                                         <constraints>
                                             <constraint firstAttribute="height" constant="30" id="bti-yv-mH5"/>
                                             <constraint firstAttribute="width" constant="30" id="mif-rR-Zco"/>
@@ -9061,37 +9104,37 @@ Start by selecting the + button to add</string>
                                 <rect key="frame" x="0.0" y="94" width="428" height="798"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="rKF-lf-1Lt">
-                                        <rect key="frame" x="0.0" y="0.0" width="428" height="269.66666666666669"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="428" height="269.33333333333331"/>
                                         <subviews>
                                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="SrJ-GV-A3W">
-                                                <rect key="frame" x="20" y="19.999999999999986" width="388" height="229.66666666666663"/>
+                                                <rect key="frame" x="20" y="20.000000000000014" width="388" height="229.33333333333337"/>
                                                 <subviews>
                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="title" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="WM0-du-fqO">
-                                                        <rect key="frame" x="20" y="20" width="71.666666666666671" height="16.333333333333329"/>
+                                                        <rect key="frame" x="20" y="20" width="64.333333333333329" height="18.666666666666671"/>
                                                         <fontDescription key="fontDescription" name="RobotoCondensed-Bold" family="Roboto Condensed" pointSize="14"/>
                                                         <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                         <nil key="highlightedColor"/>
                                                     </label>
                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="22/05/2022" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kjZ-JP-4te">
-                                                        <rect key="frame" x="20" y="41.333333333333343" width="71.666666666666671" height="16.333333333333329"/>
+                                                        <rect key="frame" x="20" y="43.666666666666657" width="64.333333333333329" height="18.666666666666671"/>
                                                         <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="14"/>
                                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                         <nil key="highlightedColor"/>
                                                     </label>
                                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="equalSpacing" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="Ghm-XJ-yg9">
-                                                        <rect key="frame" x="20" y="62.666666666666657" width="348" height="53"/>
+                                                        <rect key="frame" x="20" y="67.333333333333343" width="348" height="60"/>
                                                         <subviews>
                                                             <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="tRB-JI-dPG">
-                                                                <rect key="frame" x="0.0" y="0.0" width="348" height="16.333333333333332"/>
+                                                                <rect key="frame" x="0.0" y="0.0" width="348" height="18.666666666666668"/>
                                                                 <subviews>
                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Duration" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8c4-X0-UqE">
-                                                                        <rect key="frame" x="0.0" y="0.0" width="174" height="16.333333333333332"/>
+                                                                        <rect key="frame" x="0.0" y="0.0" width="174" height="18.666666666666668"/>
                                                                         <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="14"/>
                                                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                         <nil key="highlightedColor"/>
                                                                     </label>
                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="14:48" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GK3-6v-B7J">
-                                                                        <rect key="frame" x="174" y="0.0" width="174" height="16.333333333333332"/>
+                                                                        <rect key="frame" x="174" y="0.0" width="174" height="18.666666666666668"/>
                                                                         <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="14"/>
                                                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                         <nil key="highlightedColor"/>
@@ -9099,16 +9142,16 @@ Start by selecting the + button to add</string>
                                                                 </subviews>
                                                             </stackView>
                                                             <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="Whl-mq-tn7">
-                                                                <rect key="frame" x="0.0" y="18.333333333333343" width="348" height="16.333333333333329"/>
+                                                                <rect key="frame" x="0.0" y="20.666666666666657" width="348" height="18.666666666666671"/>
                                                                 <subviews>
                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="State / Territory" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vvH-dX-ujf">
-                                                                        <rect key="frame" x="0.0" y="0.0" width="174" height="16.333333333333332"/>
+                                                                        <rect key="frame" x="0.0" y="0.0" width="174" height="18.666666666666668"/>
                                                                         <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="14"/>
                                                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                         <nil key="highlightedColor"/>
                                                                     </label>
                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Test" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="FeS-ui-Pi5">
-                                                                        <rect key="frame" x="174" y="0.0" width="174" height="16.333333333333332"/>
+                                                                        <rect key="frame" x="174" y="0.0" width="174" height="18.666666666666668"/>
                                                                         <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="14"/>
                                                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                         <nil key="highlightedColor"/>
@@ -9116,16 +9159,16 @@ Start by selecting the + button to add</string>
                                                                 </subviews>
                                                             </stackView>
                                                             <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="kcg-Sl-ExQ">
-                                                                <rect key="frame" x="0.0" y="36.666666666666686" width="348" height="16.333333333333329"/>
+                                                                <rect key="frame" x="0.0" y="41.333333333333314" width="348" height="18.666666666666671"/>
                                                                 <subviews>
                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Professional Activity" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tQl-2D-Sk8">
-                                                                        <rect key="frame" x="0.0" y="0.0" width="174" height="16.333333333333332"/>
+                                                                        <rect key="frame" x="0.0" y="0.0" width="174" height="18.666666666666668"/>
                                                                         <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="14"/>
                                                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                         <nil key="highlightedColor"/>
                                                                     </label>
                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Test" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cni-eH-MoK">
-                                                                        <rect key="frame" x="174" y="0.0" width="174" height="16.333333333333332"/>
+                                                                        <rect key="frame" x="174" y="0.0" width="174" height="18.666666666666668"/>
                                                                         <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="14"/>
                                                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                         <nil key="highlightedColor"/>
@@ -9135,7 +9178,7 @@ Start by selecting the + button to add</string>
                                                         </subviews>
                                                     </stackView>
                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Summary of Activity" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4zB-cR-KL4">
-                                                        <rect key="frame" x="20" y="135.66666666666666" width="348" height="20"/>
+                                                        <rect key="frame" x="20" y="147.33333333333331" width="348" height="20"/>
                                                         <constraints>
                                                             <constraint firstAttribute="height" constant="20" id="HZb-3Y-nJV"/>
                                                         </constraints>
@@ -9144,7 +9187,7 @@ Start by selecting the + button to add</string>
                                                         <nil key="highlightedColor"/>
                                                     </label>
                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Lorem ipsum, or lipsum as it is sometimes known, is dummy text used in laying out print, graphic or web designs. " lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UvP-gc-9HO">
-                                                        <rect key="frame" x="20" y="160.66666666666669" width="348" height="49"/>
+                                                        <rect key="frame" x="20" y="172.33333333333331" width="348" height="37"/>
                                                         <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="14"/>
                                                         <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                         <nil key="highlightedColor"/>

@@ -36,7 +36,7 @@ class CreateProfessionalDevelopmentListViewController: UIViewController {
         if obj != nil {
             headerTitleLbl.text = "Update Professional Engagements"
             titleTextField.text = obj.title
-            durationTextField.text = ""
+            durationTextField.text = obj.start_time
             stateTextField.text = obj.jurisdiction
             professionalActivityTextField.text = obj.professional_activity
             summaryTextView.text = obj.summary
@@ -46,6 +46,10 @@ class CreateProfessionalDevelopmentListViewController: UIViewController {
     
     @IBAction func backBtnTap(_ sender: Any) {
         self.navigationController?.popViewController(animated: true)
+    }
+    
+    @IBAction func previewBtnTap(_ sender: Any) {
+        self.navigationController?.pushViewController(UIStoryboard.previewViewController(), animated: true)
     }
     
     @IBAction func durationBtnTap(_ sender: Any) {
