@@ -25,6 +25,7 @@ struct ProfessionEngagementStruct {
  
 class ProfessionalDevelopmentTableViewCell: UITableViewCell {
     @IBOutlet weak var professionalTitleLbl: UILabel!
+    @IBOutlet weak var stateLbl: UILabel!
     @IBOutlet weak var dateTimeLbl: UILabel!
 }
 
@@ -120,6 +121,7 @@ extension ProfessionalDevelopmentListViewController : UITableViewDataSource , UI
         let cell = tableView.dequeueReusableCell(withIdentifier: "ProfessionalDevelopmentTableViewCell") as! ProfessionalDevelopmentTableViewCell
         cell.professionalTitleLbl.text = self.listArr[indexPath.row].title
         cell.dateTimeLbl.text = "\(self.listArr[indexPath.row].date ?? "")        |        \(self.listArr[indexPath.row].start_time ?? "")"
+        cell.stateLbl.text = self.listArr[indexPath.row].jurisdiction
         return cell
     }
     
@@ -130,6 +132,6 @@ extension ProfessionalDevelopmentListViewController : UITableViewDataSource , UI
     }
     
     func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat {
-        return 75
+        return 115
     }
 }

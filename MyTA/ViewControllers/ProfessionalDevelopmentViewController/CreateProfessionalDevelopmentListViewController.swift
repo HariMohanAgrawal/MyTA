@@ -112,12 +112,7 @@ class CreateProfessionalDevelopmentListViewController: UIViewController {
     }
     
     @IBAction func selectProfessionalActivityBtnTap(_ sender: Any) {
-        if (stateTextField.text?.isEmpty)! {
-            iToast.show("Please select state / territory")
-        }
-        else {
-            self.setupDropDown(arr: professionalActivityList, textfield: self.professionalActivityTextField)
-        }
+        self.setupDropDown(arr: professionalActivityList, textfield: self.professionalActivityTextField)
     }
     
     func getStateApi() {

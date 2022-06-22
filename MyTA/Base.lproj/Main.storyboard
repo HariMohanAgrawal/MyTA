@@ -8465,7 +8465,7 @@ Start by selecting the + button to add</string>
                                         </connections>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BeE-pz-aet">
-                                        <rect key="frame" x="333" y="49.666666666666657" width="35" height="35"/>
+                                        <rect key="frame" x="383" y="49.666666666666657" width="35" height="35"/>
                                         <constraints>
                                             <constraint firstAttribute="height" constant="35" id="BUq-iB-qDu"/>
                                             <constraint firstAttribute="width" constant="35" id="lGx-Lt-mIh"/>
@@ -8476,37 +8476,15 @@ Start by selecting the + button to add</string>
                                             <action selector="infoBtnTap:" destination="lmo-qU-gRa" eventType="touchUpInside" id="rnk-X1-jED"/>
                                         </connections>
                                     </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jrJ-7J-KxO">
-                                        <rect key="frame" x="378" y="44" width="30" height="30"/>
-                                        <constraints>
-                                            <constraint firstAttribute="width" constant="30" id="Z0n-LI-hkf"/>
-                                            <constraint firstAttribute="height" constant="30" id="bxl-O9-Fwf"/>
-                                        </constraints>
-                                        <state key="normal" image="header-standard"/>
-                                        <connections>
-                                            <action selector="previewBtnTap:" destination="lmo-qU-gRa" eventType="touchUpInside" id="0uM-td-Yp5"/>
-                                        </connections>
-                                    </button>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="View" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Yx0-NT-Zh8">
-                                        <rect key="frame" x="380" y="74" width="26.333333333333314" height="18.666666666666671"/>
-                                        <fontDescription key="fontDescription" name="RobotoCondensed-Bold" family="Roboto Condensed" pointSize="14"/>
-                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-                                        <nil key="highlightedColor"/>
-                                    </label>
                                 </subviews>
                                 <color key="backgroundColor" red="0.050980392159999999" green="0.58039215690000001" blue="0.5568627451" alpha="1" colorSpace="calibratedRGB"/>
                                 <constraints>
                                     <constraint firstItem="OLA-l3-YOc" firstAttribute="leading" secondItem="sLG-kn-QZ0" secondAttribute="leading" constant="10" id="17i-n2-zf4"/>
-                                    <constraint firstAttribute="trailing" secondItem="jrJ-7J-KxO" secondAttribute="trailing" constant="20" id="2a9-d0-RBd"/>
-                                    <constraint firstItem="jrJ-7J-KxO" firstAttribute="centerY" secondItem="BeE-pz-aet" secondAttribute="centerY" constant="-8" id="5N3-i0-bhV"/>
                                     <constraint firstAttribute="bottom" secondItem="aGU-Up-axi" secondAttribute="bottom" constant="15" id="7ik-aq-NFH"/>
-                                    <constraint firstAttribute="trailing" secondItem="jrJ-7J-KxO" secondAttribute="trailing" constant="20" id="HRI-GR-E1R"/>
-                                    <constraint firstItem="Yx0-NT-Zh8" firstAttribute="top" secondItem="jrJ-7J-KxO" secondAttribute="bottom" id="HYU-1s-izb"/>
                                     <constraint firstItem="OLA-l3-YOc" firstAttribute="centerY" secondItem="aGU-Up-axi" secondAttribute="centerY" id="NFj-24-IIl"/>
-                                    <constraint firstItem="Yx0-NT-Zh8" firstAttribute="centerX" secondItem="jrJ-7J-KxO" secondAttribute="centerX" id="TXE-WP-VwR"/>
                                     <constraint firstItem="BeE-pz-aet" firstAttribute="centerY" secondItem="OLA-l3-YOc" secondAttribute="centerY" id="VPG-vn-Sf1"/>
+                                    <constraint firstAttribute="trailing" secondItem="BeE-pz-aet" secondAttribute="trailing" constant="10" id="W6G-w6-2d3"/>
                                     <constraint firstItem="aGU-Up-axi" firstAttribute="centerX" secondItem="sLG-kn-QZ0" secondAttribute="centerX" id="bax-Zt-wDb"/>
-                                    <constraint firstItem="jrJ-7J-KxO" firstAttribute="leading" secondItem="BeE-pz-aet" secondAttribute="trailing" constant="10" id="kKm-0q-1uC"/>
                                     <constraint firstAttribute="height" constant="94" id="yeJ-bG-a4x"/>
                                 </constraints>
                             </view>
@@ -8517,27 +8495,42 @@ Start by selecting the + button to add</string>
                                 <inset key="separatorInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
                                 <color key="sectionIndexBackgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <prototypes>
-                                    <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="ProfessionalDevelopmentTableViewCell" rowHeight="100" id="ckb-fU-7bb" customClass="ProfessionalDevelopmentTableViewCell" customModule="MyTA" customModuleProvider="target">
-                                        <rect key="frame" x="0.0" y="44.666666030883789" width="428" height="100"/>
+                                    <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="ProfessionalDevelopmentTableViewCell" rowHeight="99" id="ckb-fU-7bb" customClass="ProfessionalDevelopmentTableViewCell" customModule="MyTA" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="44.666666030883789" width="428" height="99"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="ckb-fU-7bb" id="Y6j-0R-KAQ">
-                                            <rect key="frame" x="0.0" y="0.0" width="428" height="100"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="428" height="99"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="DBo-qI-vYY">
-                                                    <rect key="frame" x="20" y="2" width="388" height="86"/>
+                                                    <rect key="frame" x="20" y="2" width="388" height="85"/>
                                                     <subviews>
                                                         <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="alt-j0-nj2">
-                                                            <rect key="frame" x="20" y="10" width="348" height="45"/>
+                                                            <rect key="frame" x="20" y="10" width="348" height="65"/>
                                                             <subviews>
                                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="online training - anaphylaxis update" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8tF-YX-UhB">
-                                                                    <rect key="frame" x="0.0" y="0.0" width="348" height="21.333333333333332"/>
+                                                                    <rect key="frame" x="0.0" y="0.0" width="348" height="22"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" constant="22" id="Ndj-bp-BYj"/>
+                                                                    </constraints>
                                                                     <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="16"/>
                                                                     <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                     <nil key="highlightedColor"/>
                                                                 </label>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="SA" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KUu-H2-8a4">
+                                                                    <rect key="frame" x="0.0" y="27" width="348" height="22"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" constant="22" id="Ywc-3s-GdU"/>
+                                                                    </constraints>
+                                                                    <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="14"/>
+                                                                    <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
                                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="24-12-2020    |    2:00 Hr" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="M2O-va-eAi">
-                                                                    <rect key="frame" x="0.0" y="26.333333333333336" width="348" height="18.666666666666664"/>
+                                                                    <rect key="frame" x="0.0" y="54" width="348" height="11"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" constant="22" id="XA7-h1-YXI"/>
+                                                                    </constraints>
                                                                     <fontDescription key="fontDescription" name="RobotoCondensed-Regular" family="Roboto Condensed" pointSize="14"/>
                                                                     <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                                     <nil key="highlightedColor"/>
@@ -8549,6 +8542,7 @@ Start by selecting the + button to add</string>
                                                     <constraints>
                                                         <constraint firstAttribute="trailing" secondItem="alt-j0-nj2" secondAttribute="trailing" constant="20" id="H98-Mt-Ij1"/>
                                                         <constraint firstItem="alt-j0-nj2" firstAttribute="top" secondItem="DBo-qI-vYY" secondAttribute="top" constant="10" id="JzT-8h-3dt"/>
+                                                        <constraint firstAttribute="bottom" secondItem="alt-j0-nj2" secondAttribute="bottom" constant="10" id="NRf-Wg-Wxi"/>
                                                         <constraint firstItem="alt-j0-nj2" firstAttribute="leading" secondItem="DBo-qI-vYY" secondAttribute="leading" constant="20" id="tDC-PJ-E5a"/>
                                                     </constraints>
                                                     <userDefinedRuntimeAttributes>
@@ -8572,6 +8566,7 @@ Start by selecting the + button to add</string>
                                         <connections>
                                             <outlet property="dateTimeLbl" destination="M2O-va-eAi" id="RST-UB-36L"/>
                                             <outlet property="professionalTitleLbl" destination="8tF-YX-UhB" id="07u-Mn-NTA"/>
+                                            <outlet property="stateLbl" destination="KUu-H2-8a4" id="vsH-zC-V8S"/>
                                         </connections>
                                     </tableViewCell>
                                 </prototypes>
@@ -8619,7 +8614,7 @@ Start by selecting the + button to add</string>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="VEF-Tm-cea" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="5300.467289719626" y="2110.3671706263499"/>
+            <point key="canvasLocation" x="5300.467289719626" y="2109.7192224622031"/>
         </scene>
         <!--Create Professional Development List View Controller-->
         <scene sceneID="9OB-2g-lRV">
