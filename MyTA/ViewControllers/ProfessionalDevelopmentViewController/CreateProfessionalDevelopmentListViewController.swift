@@ -130,9 +130,9 @@ class CreateProfessionalDevelopmentListViewController: UIViewController {
                 }
                 else {
                     iToast.show(json["message"].stringValue)
-                    if json["status"].stringValue == "Subscription Expired" {
-                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-                    }
+//                    if json["status"].stringValue == "Subscription Expired" {
+//                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+//                    }
                 }
             }, errorBlock: { (NSError) in
                 iToast.show(kUnexpectedErrorAlertString)
@@ -159,9 +159,9 @@ class CreateProfessionalDevelopmentListViewController: UIViewController {
                 }
                 else {
                     iToast.show(json["message"].stringValue)
-                    if json["status"].stringValue == "Subscription Expired" {
-                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-                    }
+//                    if json["status"].stringValue == "Subscription Expired" {
+//                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+//                    }
                 }
             }, errorBlock: { (NSError) in
                 iToast.show(kUnexpectedErrorAlertString)
@@ -222,9 +222,9 @@ class CreateProfessionalDevelopmentListViewController: UIViewController {
                 }
                 else {
                     iToast.show(json["message"].stringValue)
-                    if json["status"].stringValue == "Subscription Expired" {
-                       self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-                    }
+//                    if json["status"].stringValue == "Subscription Expired" {
+//                       self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+//                    }
                 }
             }, errorBlock: { (NSError) in
                 iToast.show(kUnexpectedErrorAlertString)
@@ -286,7 +286,7 @@ extension CreateProfessionalDevelopmentListViewController {
 extension CreateProfessionalDevelopmentListViewController : UITextViewDelegate {
     func textView(_ textView: UITextView, shouldChangeTextIn range: NSRange, replacementText text: String) -> Bool {
         if textView == summaryTextView {
-            let isAtLimit = textView.text.count + text.count <= 200
+            let isAtLimit = textView.text.count + text.count <= 400
             return isAtLimit
         }
         return true

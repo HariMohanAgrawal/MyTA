@@ -32,15 +32,15 @@ class WelcomeViewController: UIViewController {
     }
    
     @IBAction func freeTrialBtnTap(_ sender: Any) {
-        let viewController = UIStoryboard.signUpViewController()
-        viewController.freeTrialClickBool = true
-        self.navigationController?.pushViewController(viewController, animated: true)
+//        let viewController = UIStoryboard.signUpViewController()
+//        viewController.freeTrialClickBool = true
+//        self.navigationController?.pushViewController(viewController, animated: true)
     }
     
     @IBAction func subscriptionBtnTap(_ sender: Any) {
-        let viewController = UIStoryboard.signUpViewController()
-        viewController.subcriptionClickBool = true
-        self.navigationController?.pushViewController(viewController, animated: true)
+//        let viewController = UIStoryboard.signUpViewController()
+//        viewController.subcriptionClickBool = true
+//        self.navigationController?.pushViewController(viewController, animated: true)
        }
     
     @IBAction func loginBtnTap(_ sender: Any) {
@@ -48,7 +48,7 @@ class WelcomeViewController: UIViewController {
        }
     
     @IBAction func supervisonBtnTap(_ sender: Any) {
-        let viewController = UIStoryboard.signUpViewController()
-        self.navigationController?.pushViewController(viewController, animated: true)
+//        let viewController = UIStoryboard.signUpViewController()
+//        self.navigationController?.pushViewController(viewController, animated: true)
        }  
 }

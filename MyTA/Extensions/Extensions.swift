@@ -176,6 +176,9 @@ extension UIStoryboard {
     class func statesAndTerritoriesDetailViewController() -> StatesAndTerritoriesDetailViewController {
         return mainStoryBoard().instantiateViewController(withIdentifier: "StatesAndTerritoriesDetailViewController") as! StatesAndTerritoriesDetailViewController
     }
+    class func aPSTInfoViewController() -> APSTInfoViewController {
+        return mainStoryBoard().instantiateViewController(withIdentifier: "APSTInfoViewController") as! APSTInfoViewController
+    }
 }
 
 extension UIView{

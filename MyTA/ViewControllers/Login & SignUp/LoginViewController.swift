@@ -83,9 +83,9 @@ class LoginViewController: UIViewController {
                 }
                 else {
                     iToast.show(json["message"].stringValue)
-                    if json["status"].stringValue == "Subscription Expired" {
-                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-                    }
+//                    if json["status"].stringValue == "Subscription Expired" {
+//                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+//                    }
                 }
             }, errorBlock: { (NSError) in
                 iToast.show(kUnexpectedErrorAlertString)
@@ -98,8 +98,8 @@ class LoginViewController: UIViewController {
     }
     
     @IBAction func registerBtnTap(_ sender: Any) {
-        let viewController = UIStoryboard.signUpViewController()
-        self.navigationController?.pushViewController(viewController, animated: true)  
+//        let viewController = UIStoryboard.signUpViewController()
+//        self.navigationController?.pushViewController(viewController, animated: true)  
     }
     
     @IBAction func gmailLoginBtnTap(_ sender: Any) {

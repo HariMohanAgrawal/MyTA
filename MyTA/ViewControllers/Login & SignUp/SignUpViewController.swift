@@ -285,43 +285,49 @@ class SignUpViewController: UIViewController {
                 let success = json["success"].stringValue
                 if success  == "true"  {
                     iToast.show(json["message"].stringValue)
-                    //                    self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-//                    self.navigationController?.popViewController(animated: true)
-                    
-                    UserDefaults.standard.setValue(true, forKey: USER_DEFAULTS_KEYS.IS_LOGIN)
-                    UserDefaults.standard.setValue(json["data"]["token"].stringValue, forKey: USER_DEFAULTS_KEYS.LOGIN_TOKEN)
-                    UserDefaults.standard.setValue(json["data"]["fname"].stringValue + " " + json["data"]["lname"].stringValue, forKey: USER_DEFAULTS_KEYS.USER_NAME)
-                    UserDefaults.standard.setValue(json["data"]["id"].stringValue, forKey: USER_DEFAULTS_KEYS.USER_ID)
-                    UserDefaults.standard.setValue(json["data"]["email"].stringValue, forKey: USER_DEFAULTS_KEYS.USER_EMAIL)
-                    UserDefaults.standard.setValue(json["data"]["school_id"].stringValue, forKey: USER_DEFAULTS_KEYS.SCHOOL_ID)
-                    UserDefaults.standard.setValue(json["data"]["school_name"].stringValue, forKey: USER_DEFAULTS_KEYS.SCHOOL_NAME)
-                    UserDefaults.standard.setValue(json["data"]["phone"].stringValue, forKey: USER_DEFAULTS_KEYS.USER_PHONE)
+                   
+                    if json["IsTeacherRegistered"].stringValue == "1" {
+                        //                    self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+    //                    self.navigationController?.popViewController(animated: true)
+                        
+                        UserDefaults.standard.setValue(true, forKey: USER_DEFAULTS_KEYS.IS_LOGIN)
+                        UserDefaults.standard.setValue(json["data"]["token"].stringValue, forKey: USER_DEFAULTS_KEYS.LOGIN_TOKEN)
+                        UserDefaults.standard.setValue(json["data"]["fname"].stringValue + " " + json["data"]["lname"].stringValue, forKey: USER_DEFAULTS_KEYS.USER_NAME)
+                        UserDefaults.standard.setValue(json["data"]["id"].stringValue, forKey: USER_DEFAULTS_KEYS.USER_ID)
+                        UserDefaults.standard.setValue(json["data"]["email"].stringValue, forKey: USER_DEFAULTS_KEYS.USER_EMAIL)
+                        UserDefaults.standard.setValue(json["data"]["school_id"].stringValue, forKey: USER_DEFAULTS_KEYS.SCHOOL_ID)
+                        UserDefaults.standard.setValue(json["data"]["school_name"].stringValue, forKey: USER_DEFAULTS_KEYS.SCHOOL_NAME)
+                        UserDefaults.standard.setValue(json["data"]["phone"].stringValue, forKey: USER_DEFAULTS_KEYS.USER_PHONE)
 
-                    if json["data"]["current_role"].stringValue == "" {
-                        UserDefaults.standard.setValue(json["data"]["role"].stringValue.prefix(1), forKey: USER_DEFAULTS_KEYS.USER_CURRENT_ROLE)
-                    }
-                    else {
-                        UserDefaults.standard.setValue(json["data"]["current_role"].stringValue, forKey: USER_DEFAULTS_KEYS.USER_CURRENT_ROLE)
-                    }
-                    UserDefaults.standard.synchronize()
-                    
-                    initialiseAppWithController(UIStoryboard.tabBarViewController())
+                        if json["data"]["current_role"].stringValue == "" {
+                            UserDefaults.standard.setValue(json["data"]["role"].stringValue.prefix(1), forKey: USER_DEFAULTS_KEYS.USER_CURRENT_ROLE)
+                        }
+                        else {
+                            UserDefaults.standard.setValue(json["data"]["current_role"].stringValue, forKey: USER_DEFAULTS_KEYS.USER_CURRENT_ROLE)
+                        }
+                        UserDefaults.standard.synchronize()
+                        
+                        initialiseAppWithController(UIStoryboard.tabBarViewController())
 
-//                    if self.subcriptionClickBool {
-//                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-//                    }
-//                    else if self.freeTrialClickBool {
-//                        initialiseAppWithController(UIStoryboard.tabBarViewController())
-//                    }
-//                    else {
-//                        initialiseAppWithController(UIStoryboard.tabBarViewController())
-//                    }
+    //                    if self.subcriptionClickBool {
+    //                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+    //                    }
+    //                    else if self.freeTrialClickBool {
+    //                        initialiseAppWithController(UIStoryboard.tabBarViewController())
+    //                    }
+    //                    else {
+    //                        initialiseAppWithController(UIStoryboard.tabBarViewController())
+    //                    }
+                    } else {
+                        logoutUser()
+                        iToast.show("E-mail sent successfully, Please verify your mail Id.")
+                    }
                 }
                 else {
                     iToast.show(json["message"].stringValue)
-                    if json["status"].stringValue == "Subscription Expired" {
-                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-                    }
+//                    if json["status"].stringValue == "Subscription Expired" {
+//                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+//                    }
                 }
             }, errorBlock: { (NSError) in
                 iToast.show(kUnexpectedErrorAlertString)

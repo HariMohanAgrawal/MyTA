@@ -80,9 +80,9 @@ class CreateCollegialMeetingsListViewController: UIViewController {
                 }
                 else {
                     iToast.show(json["message"].stringValue)
-                    if json["status"].stringValue == "Subscription Expired" {
-                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-                    }
+//                    if json["status"].stringValue == "Subscription Expired" {
+//                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+//                    }
                 }
             }, errorBlock: { (NSError) in
                 iToast.show(kUnexpectedErrorAlertString)
@@ -123,9 +123,9 @@ class CreateCollegialMeetingsListViewController: UIViewController {
                 }
                 else {
                     iToast.show(json["message"].stringValue)
-                    if json["status"].stringValue == "Subscription Expired" {
-                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-                    }
+//                    if json["status"].stringValue == "Subscription Expired" {
+//                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+//                    }
                 }
             }, errorBlock: { (NSError) in
                 iToast.show(kUnexpectedErrorAlertString)
@@ -263,9 +263,9 @@ class CreateCollegialMeetingsListViewController: UIViewController {
                 }
                 else {
                     iToast.show(json["message"].stringValue)
-                    if json["status"].stringValue == "Subscription Expired" {
-                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-                    }
+//                    if json["status"].stringValue == "Subscription Expired" {
+//                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+//                    }
                 }
             }, errorBlock: { (NSError) in
                 iToast.show(kUnexpectedErrorAlertString)

@@ -37,6 +37,8 @@ class ProfessionalDevelopmentListViewController: UIViewController, closeProfessi
     @IBOutlet weak var backBtn: UIButton!
     @IBOutlet weak var tblView: UITableView!
     @IBOutlet weak var emptyLbl: UILabel!
+    @IBOutlet weak var bottomUIView: UIView!
+    @IBOutlet weak var bottomHourCountLbl: UILabel!
     var listArr : [ProfessionEngagementStruct] = []
 
     override func viewDidLoad() {
@@ -50,6 +52,7 @@ class ProfessionalDevelopmentListViewController: UIViewController, closeProfessi
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(true)
         
+        self.bottomUIView.isHidden = true
         self.getProfessionalDevelopmentListAPI()
     }
     
@@ -69,18 +72,21 @@ class ProfessionalDevelopmentListViewController: UIViewController, closeProfessi
                     
                     if self.listArr.count > 0 {
                         self.emptyLbl.isHidden = true
+                        self.bottomUIView.isHidden = false
+                        self.bottomHourCountLbl.text = json["total_hours"].stringValue  
                     }
                     else {
-                        self.emptyLbl.isHidden = false  
+                        self.emptyLbl.isHidden = false
+                        self.bottomUIView.isHidden = true
                     }
                     
                     self.tblView.reloadData()
                 }
                 else {
                     iToast.show(json["message"].stringValue)
-                    if json["status"].stringValue == "Subscription Expired" {
-                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-                    }  
+//                    if json["status"].stringValue == "Subscription Expired" {
+//                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+//                    }  
                 }
             }, errorBlock: { (NSError) in
                 iToast.show(kUnexpectedErrorAlertString)
@@ -90,10 +96,6 @@ class ProfessionalDevelopmentListViewController: UIViewController, closeProfessi
         else{
             iToast.show("Please Check internet connection")
         }
-    }
-    
-    @IBAction func previewBtnTap(_ sender: Any) {
-        self.navigationController?.pushViewController(UIStoryboard.previewViewController(), animated: true)
     }
     
     @IBAction func createProfessionalDevelopmentBtnTap(_ sender: Any) {

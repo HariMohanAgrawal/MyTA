@@ -29,6 +29,7 @@ target 'MyTA' do
     installer.pods_project.build_configurations.each do |config|
       config.build_settings.delete('CODE_SIGNING_ALLOWED')
       config.build_settings.delete('CODE_SIGNING_REQUIRED')
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '12.0' #set your minimum version your all pods will set to mininum 13.1 version :-)
     end
   end
   

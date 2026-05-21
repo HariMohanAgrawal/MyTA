@@ -9,8 +9,11 @@
 import UIKit
   import PDFKit
 
-class PreviewViewController: UIViewController {
-
+class PreviewViewController: UIViewController, closeProfessionalDevelopmentInfoPopUpTransparent {
+    func closePopUpView() {
+        
+    }
+    
     override func viewDidLoad() {
         super.viewDidLoad()
 
@@ -40,5 +43,11 @@ class PreviewViewController: UIViewController {
     
     @IBAction func crossBtnTap(_ sender: Any) {
         self.navigationController?.popViewController(animated: true)
+    }
+    
+    @IBAction func infoBtnTap(_ sender: Any) {
+        let vc = UIStoryboard.aPSTInfoViewController()
+        vc.modalPresentationStyle = .overFullScreen
+        self.present(vc, animated: false)  
     }
 }

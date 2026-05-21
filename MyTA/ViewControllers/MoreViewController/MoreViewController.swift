@@ -18,7 +18,7 @@ class MoreViewController: UIViewController {
     @IBOutlet weak var versionLbl: UILabel!
     //    var optionsNameArray : [String] = ["Profile", "PDP Plan Observation", "Lesson Plan Observation", "Professional Journal", "Professional Development", "Collegial Meetings", "Professional Membership", "Privacy Policy", "Terms & Conditions", "FAQ", "About Us", "Contact Us", "Logout"]
     
-    var optionsNameArray : [String] = ["Profile", "The 7 Teaching Standards", "My Professional Engagements", "States and Territories Educational Jurisdictions", "Privacy Policy", "Terms of Use", "FAQ", "About Us", "Contact Us", "Logout"]
+    var optionsNameArray : [String] = ["Profile", "The 7 Teaching Standards", "Accreditation - Maintenance", "States and Territories Educational Jurisdictions", "Privacy Policy", "Terms of Use", "FAQ", "About Us", "Contact Us", "Logout"]
   
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -43,9 +43,9 @@ class MoreViewController: UIViewController {
                 }
                 else {
                     iToast.show(json["message"].stringValue)
-                    if json["status"].stringValue == "Subscription Expired" {
-                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-                    }
+//                    if json["status"].stringValue == "Subscription Expired" {
+//                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+//                    }
                 }
             }, errorBlock: { (NSError) in
                 iToast.show(kUnexpectedErrorAlertString)
@@ -70,9 +70,9 @@ class MoreViewController: UIViewController {
                 }
                 else {
                     iToast.show(json["message"].stringValue)
-                    if json["status"].stringValue == "Subscription Expired" {
-                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
-                    }
+//                    if json["status"].stringValue == "Subscription Expired" {
+//                        self.navigationController?.pushViewController(UIStoryboard.subscriptionViewController(), animated: true)
+//                    }
                 }
             }, errorBlock: { (NSError) in
                 iToast.show(kUnexpectedErrorAlertString)
